@@ -10,6 +10,17 @@ mods and server-only mods have already been removed).
 - Java Version:       Java 21 (64-bit)
 - Recommended RAM:    4 GB - 6 GB (minimum 4 GB; do not exceed 8 GB)
 
+--- BEFORE IMPORTING (LAUNCHER SETUP) ---
+You MUST have Minecraft 1.21.1 with Fabric Loader (0.18.2+ / 0.20.1) installed
+in your launcher BEFORE importing files into that folder:
+- Legacy Launcher (llaun.ch):
+  1. Open Legacy Launcher -> Settings -> enable "Separate directory for each version".
+  2. Install & launch "Fabric 1.21.1" once (Fabric Loader 0.18.2+), then close it.
+  3. In Rimeverse Modpacks, select that folder (e.g. game\home\Fabric 1.21.1).
+- Modrinth App:
+  1. Create a new Custom Instance -> Minecraft 1.21.1 -> Fabric 0.20.1.
+  2. In Rimeverse Modpacks, select that instance's folder inside ModrinthApp\profiles\.
+
 --- CREDITS & DISCLAIMER ---
 Rimeverse does not own the third-party mods or resource packs in this pack.
 All rights belong to their respective creators on Modrinth & CurseForge.
