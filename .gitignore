@@ -25,6 +25,7 @@ Jadid/*
 !Jadid/Guide.txt
 !Jadid/JADID_CREDITS.md
 !Jadid/options.txt
+!Jadid/options.amecs.key_modifiers.txt
 
 # ------------------------------------------------------------------------------
 # PACK 2: Jadid (Low-End)
@@ -40,6 +41,7 @@ Jadid (Low)/*
 !Jadid (Low)/Guide.txt
 !Jadid (Low)/JADID_CREDITS.md
 !Jadid (Low)/options.txt
+!Jadid (Low)/options.amecs.key_modifiers.txt
 
 # Never commit transient/cache files inside config/
 **/username-cache.json
