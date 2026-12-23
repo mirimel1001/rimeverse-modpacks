@@ -10,6 +10,11 @@ mods and server-only mods have already been removed).
 - Java Version:       Java 21 (64-bit)
 - Recommended RAM:    4 GB - 6 GB (minimum 4 GB; do not exceed 8 GB)
 
+--- CREDITS & DISCLAIMER ---
+Rimeverse does not own the third-party mods or resource packs in this pack.
+All rights belong to their respective creators on Modrinth & CurseForge.
+See JADID_CREDITS.md for full attributions.
+
 Total mods currently in this profile: 70
 - All 70 mods in mods/ are on the Never Remove List (required for the server,
   FPS/RAM optimization, atmosphere/audio, or core QoL experience).

@@ -1,0 +1,44 @@
+================================================================================
+                     JADID (HIGH-END PC) — MODPACK GUIDE
+================================================================================
+Welcome to Jadid (High-End Edition)! This is the full visual version of the
+Jadid multiplayer survival RPG modpack, including shader support, custom mob
+models/animations, and full resource packs.
+
+--- VERSION & SYSTEM REQUIREMENTS ---
+- Minecraft Version:  1.21.1
+- Mod Loader:         Fabric Loader 0.20.1 (minimum required: 0.18.2+)
+- Java Version:       Java 21 (64-bit)
+- Recommended RAM:    6 GB - 8 GB (minimum 6 GB; do not exceed 10 GB)
+
+--- HOW TO SYNC & UPDATE ---
+Use "Rimeverse Minecraft Modpacks.exe" before launching Modrinth App or Legacy
+Launcher to automatically see new/updated/removed mods and apply only the
+changes you want. Your own personal client mods are never deleted unless you
+check them.
+
+--- OPTIONAL CLIENT-SIDE MODS (Safe to disable/remove if FPS drops) ---
+- Iris Shaders + Enhanced Celestials 2: Shaders (must remove together)
+- Entity Model Features (EMF) + Entity Texture Features (ETF)
+  + FreshAnimations / Fresh Moves resource packs (must remove together)
+- NotEnoughAnimations
+- Inventory Profiles Next + libIPN (Jadid already has a built-in middle-click sorter!)
+- YetAnotherConfigLib (YACL)
+
+(If you want a pre-trimmed pack for weaker PCs, switch to "Jadid (Low)" in
+ Rimeverse Minecraft Modpacks!)
+
+--- NEVER REMOVE ---
+- All FPS/RAM boosters: Sodium, Lithium, ImmediatelyFast, EntityCulling,
+  FerriteCore, ModernFix, Dynamic FPS.
+- Core modpack, audio & voice: Jadid (jadid-1.0.0.jar), Sound Physics
+  Remastered, Simple Voice Chat, Fabric API, Fabric Language Kotlin.
+- All gameplay, worldgen, combat, RPG, mob, travel, and library mods required
+  to match the multiplayer server (including Mod Menu, Simply Tooltips, and
+  Player Animator).
+
+--- CREDITS & DISCLAIMER ---
+Rimeverse does not own the third-party mods or resource packs in this pack.
+All rights belong to their respective creators on Modrinth & CurseForge.
+See JADID_CREDITS.md for full attributions.
+================================================================================

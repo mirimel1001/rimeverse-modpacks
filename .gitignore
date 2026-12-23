@@ -22,6 +22,8 @@ Jadid/*
 !Jadid/config/**
 !Jadid/resourcepacks/
 !Jadid/resourcepacks/**
+!Jadid/Guide.txt
+!Jadid/JADID_CREDITS.md
 !Jadid/options.txt
 
 # ------------------------------------------------------------------------------
@@ -36,6 +38,7 @@ Jadid (Low)/*
 !Jadid (Low)/resourcepacks/
 !Jadid (Low)/resourcepacks/**
 !Jadid (Low)/Guide.txt
+!Jadid (Low)/JADID_CREDITS.md
 !Jadid (Low)/options.txt
 
 # Never commit transient/cache files inside config/

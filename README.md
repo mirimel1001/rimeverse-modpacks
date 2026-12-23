@@ -1,0 +1,39 @@
+# Rimeverse Minecraft Modpacks
+
+Official repository for **Rimeverse Minecraft Modpacks** — designed for effortless 1-click syncing across **Modrinth App** and **Legacy Launcher (`llaun.ch`)** using the **Rimeverse Minecraft Modpacks** desktop manager.
+
+---
+
+## Enlisted Modpacks
+
+| Modpack Folder | Edition | Minecraft / Loader | Recommended RAM | Notes |
+| :--- | :--- | :--- | :--- | :--- |
+| **`Jadid`** | High-End PC | `1.21.1` • Fabric `0.20.1` (min `0.18.2+`) | 6 – 8 GB | Full visual experience (Iris Shaders, EMF/ETF, animations, extra resource packs) |
+| **`Jadid (Low)`** | Low-End PC | `1.21.1` • Fabric `0.20.1` (min `0.18.2+`) | 4 – 6 GB | Pre-trimmed for weak PCs (heavy visual/shader mods removed, all FPS boosters kept) |
+
+*(New Rimeverse modpacks added to this repository are automatically detected by the Rimeverse Minecraft Modpacks app.)*
+
+---
+
+## How to Install & Update
+
+1. Download and open **`Rimeverse Minecraft Modpacks.exe`**.
+2. Click **`1. Modpack Selection`** and choose your modpack (e.g. `Jadid` or `Jadid (Low)`).
+3. Click **`2. Launcher Selection`** and pick **Legacy Launcher** or **Modrinth App**.
+4. Pick your **Import Folder** (e.g. your Modrinth profile folder or Legacy Launcher `game\home\Fabric 1.21.1` folder).
+5. Review the checklist (**`[+ NEW]`**, **`[~ UPDATE]`**, **`[- REMOVED]`**, **`[* PERSONAL]`**), check/uncheck whatever you want, and click **`Import / Update Selected`**.
+6. Click **`▶ Launch`** to play!
+
+> **Requirements:** Minecraft `1.21.1`, **Fabric Loader `0.18.2+`** (`0.20.1` recommended), and **Java 21 (64-bit)**.
+
+---
+
+## Disclaimer & Third-Party Credits
+
+**Rimeverse does NOT own, claim authorship of, or hold copyright over the third-party Minecraft mods, libraries, or resource packs included in these modpacks.**
+
+- All third-party mods, libraries, and resource packs belong strictly to their respective authors and are distributed solely for private friend-group / community multiplayer convenience under their respective licenses (MIT, LGPL, Apache, GPL, CC, etc.).
+- Please support the original creators on [Modrinth](https://modrinth.com/) and [CurseForge](https://www.curseforge.com/minecraft).
+- Full per-mod credits and attributions are included inside each pack's `JADID_CREDITS.md` and `Guide.txt`.
+- Only the custom companion mod (`jadid-1.0.0.jar`), custom quest/pack configurations, and the Rimeverse Modpacks sync utility are authored by **Rimeverse**.
+- If you are a mod or resource pack author and would like your work removed from this repository, please open an issue and it will be removed promptly.
