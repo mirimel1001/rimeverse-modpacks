@@ -1,0 +1,49 @@
+{
+    "chapter":  "questlog:ruins",
+    "sort_order":  6,
+    "order":  6,
+    "left_panel_width":  235,
+    "right_panel_width":  240,
+    "panel_height":  175,
+    "title":  "The Undying Idol",
+    "description":  "Storm a shadowed Woodland Mansion, strike down an Evoker, and claim a Totem of Undying.",
+    "icon":  {
+                 "item":  "minecraft:totem_of_undying"
+             },
+    "prerequisites":  [
+
+                      ],
+    "objectives":  [
+                       {
+                           "type":  "questlog:entity_kill",
+                           "entity":  "minecraft:evoker",
+                           "required_amount":  1,
+                           "name":  "Defeat an Evoker"
+                       },
+                       {
+                           "type":  "questlog:item_obtain",
+                           "item":  "minecraft:totem_of_undying",
+                           "required_amount":  1,
+                           "name":  "Obtain a Totem of Undying"
+                       }
+                   ],
+    "rewards":  [
+                    {
+                        "type":  "questlog:item",
+                        "item":  "minecraft:emerald_block",
+                        "count":  4
+                    },
+                    {
+                        "type":  "questlog:item",
+                        "item":  "simplyswords:runefused_gem",
+                        "count":  1
+                    },
+                    {
+                        "type":  "questlog:experience",
+                        "experience":  1350
+                    }
+                ],
+    "repeatable":  false,
+    "toast_on_unlock":  false,
+    "toast_on_complete":  true
+}

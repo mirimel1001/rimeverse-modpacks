@@ -1,0 +1,10 @@
+{
+    "default_chapter":  false,
+    "name":  "VII. Forgotten Realms",
+    "icon":  {
+                 "item":  "minecraft:compass"
+             },
+    "hidden":  false,
+    "order":  7,
+    "sort_order":  7
+}

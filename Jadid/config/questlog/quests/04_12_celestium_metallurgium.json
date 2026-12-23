@@ -1,0 +1,70 @@
+{
+    "chapter":  "questlog:forge",
+    "sort_order":  12,
+    "order":  12,
+    "left_panel_width":  235,
+    "right_panel_width":  240,
+    "panel_height":  175,
+    "title":  "Metals of the Gods",
+    "description":  "Alloy 4 Celestium Ingots and 4 Metallurgium Ingots - the pinnacle of smithing in all of Jadid.",
+    "icon":  {
+                 "item":  "mythicmetals:celestium_ingot"
+             },
+    "prerequisites":  [
+
+                      ],
+    "objectives":  [
+                       {
+                           "type":  "questlog:quest_complete",
+                           "quest":  "questlog:04_11_end_forge",
+                           "name":  "§cPrerequisite: §rCrucible of the Void §7(V. The Deep Forge)"
+                       },
+                       {
+                           "type":  "questlog:item_obtain",
+                           "item":  "mythicmetals:celestium_ingot",
+                           "required_amount":  4,
+                           "name":  "Obtain 4 Celestium Ingots"
+                       },
+                       {
+                           "type":  "questlog:item_obtain",
+                           "item":  "mythicmetals:metallurgium_ingot",
+                           "required_amount":  4,
+                           "name":  "Obtain 4 Metallurgium Ingots"
+                       }
+                   ],
+    "rewards":  [
+                    {
+                        "type":  "questlog:choice",
+                        "pick_count":  1,
+                        "choices":  [
+                                        {
+                                            "type":  "questlog:item",
+                                            "item":  "mythicmetals:celestium_helmet",
+                                            "count":  1
+                                        },
+                                        {
+                                            "type":  "questlog:item",
+                                            "item":  "mythicmetals:metallurgium_helmet",
+                                            "count":  1
+                                        }
+                                    ]
+                    },
+                    {
+                        "type":  "questlog:item",
+                        "item":  "simplyswords:empowered_remnant",
+                        "count":  1
+                    },
+                    {
+                        "type":  "questlog:item",
+                        "item":  "simplyswords:runefused_gem",
+                        "count":  1
+                    },
+                    {
+                        "type":  "questlog:experience",
+                        "experience":  3600
+                    }
+                ],
+    "repeatable":  false,
+    "toast_on_unlock":  false,
+    "toast_on_complete":  true
+}

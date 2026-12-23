@@ -1,0 +1,38 @@
+{
+    "chapter":  "questlog:combat",
+    "sort_order":  8,
+    "order":  8,
+    "left_panel_width":  235,
+    "right_panel_width":  240,
+    "panel_height":  175,
+    "title":  "Spear of the Tides",
+    "description":  "Wrestle a Trident from the Drowned guardians of the deep sea.",
+    "icon":  {
+                 "item":  "minecraft:trident"
+             },
+    "prerequisites":  [
+
+                      ],
+    "objectives":  [
+                       {
+                           "type":  "questlog:item_obtain",
+                           "item":  "minecraft:trident",
+                           "required_amount":  1,
+                           "name":  "Obtain a Trident"
+                       }
+                   ],
+    "rewards":  [
+                    {
+                        "type":  "questlog:item",
+                        "item":  "minecraft:heart_of_the_sea",
+                        "count":  1
+                    },
+                    {
+                        "type":  "questlog:experience",
+                        "experience":  1350
+                    }
+                ],
+    "repeatable":  false,
+    "toast_on_unlock":  false,
+    "toast_on_complete":  true
+}

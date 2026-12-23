@@ -1,0 +1,65 @@
+{
+    "chapter":  "questlog:arsenal",
+    "sort_order":  4,
+    "order":  4,
+    "left_panel_width":  235,
+    "right_panel_width":  240,
+    "panel_height":  175,
+    "title":  "Wrath of the Tempest",
+    "description":  "Channel the fury of the sky: gather 8 Copper Blocks and vanquish 10 Creepers to claim a storm-forged weapon.",
+    "icon":  {
+                 "item":  "simplyswords:stormbringer"
+             },
+    "prerequisites":  [
+
+                      ],
+    "objectives":  [
+                       {
+                           "type":  "questlog:item_obtain",
+                           "item":  "minecraft:copper_block",
+                           "required_amount":  8,
+                           "name":  "Obtain 8 Copper Blocks"
+                       },
+                       {
+                           "type":  "questlog:entity_kill",
+                           "entity":  "minecraft:creeper",
+                           "required_amount":  10,
+                           "name":  "Defeat 10 Creepers"
+                       }
+                   ],
+    "rewards":  [
+                    {
+                        "type":  "questlog:choice",
+                        "pick_count":  1,
+                        "choices":  [
+                                        {
+                                            "type":  "questlog:item",
+                                            "item":  "simplyswords:stormbringer",
+                                            "count":  1
+                                        },
+                                        {
+                                            "type":  "questlog:item",
+                                            "item":  "simplyswords:storms_edge",
+                                            "count":  1
+                                        },
+                                        {
+                                            "type":  "questlog:item",
+                                            "item":  "simplyswords:mjolnir",
+                                            "count":  1
+                                        }
+                                    ]
+                    },
+                    {
+                        "type":  "questlog:item",
+                        "item":  "simplyswords:runefused_gem",
+                        "count":  1
+                    },
+                    {
+                        "type":  "questlog:experience",
+                        "experience":  1050
+                    }
+                ],
+    "repeatable":  false,
+    "toast_on_unlock":  false,
+    "toast_on_complete":  true
+}

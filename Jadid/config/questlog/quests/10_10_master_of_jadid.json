@@ -1,0 +1,62 @@
+{
+    "chapter":  "questlog:titans",
+    "sort_order":  10,
+    "order":  10,
+    "left_panel_width":  235,
+    "right_panel_width":  240,
+    "panel_height":  175,
+    "title":  "Sovereign of Jadid",
+    "description":  "You arrived in Jadid with bare hands and an uncertain fate. Now the Titans lie broken, the wilds know your name, and the realm itself bows to you. Claim your crown, Sovereign.",
+    "icon":  {
+                 "item":  "mythicmetals:metallurgium_helmet"
+             },
+    "prerequisites":  [
+
+                      ],
+    "objectives":  [
+                       {
+                           "type":  "questlog:quest_complete",
+                           "quest":  "questlog:10_06_trophy_vault",
+                           "name":  "§cPrerequisite: §rRelics of the Four §7(XI. The Four Titans)"
+                       },
+                       {
+                           "type":  "questlog:quest_complete",
+                           "quest":  "questlog:10_07_mythic_knight",
+                           "name":  "§cPrerequisite: §rCrowned in Celestium §7(X. The Four Titans)"
+                       },
+                       {
+                           "type":  "questlog:quest_complete",
+                           "quest":  "questlog:10_08_vanilla_quad",
+                           "name":  "§cPrerequisite: §rLords of the Old World §7(X. The Four Titans)"
+                       },
+                       {
+                           "type":  "questlog:quest_complete",
+                           "quest":  "questlog:10_09_grand_engineer",
+                           "name":  "§cPrerequisite: §rMaster of Craft \u0026 Beast §7(X. The Four Titans)"
+                       },
+                       {
+                           "type":  "questlog:quest_complete",
+                           "quest":  "questlog:09_11_nightmare_slayer",
+                           "name":  "§cPrerequisite: §rBane of the Dark §7(IX. The Darkened Wilds)"
+                       }
+                   ],
+    "rewards":  [
+                    {
+                        "type":  "questlog:item",
+                        "item":  "minecraft:enchanted_golden_apple",
+                        "count":  8
+                    },
+                    {
+                        "type":  "questlog:item",
+                        "item":  "minecraft:netherite_block",
+                        "count":  4
+                    },
+                    {
+                        "type":  "questlog:experience",
+                        "experience":  15000
+                    }
+                ],
+    "repeatable":  false,
+    "toast_on_unlock":  false,
+    "toast_on_complete":  true
+}

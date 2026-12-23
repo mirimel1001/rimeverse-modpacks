@@ -1,0 +1,229 @@
+================================================================================
+                        JADID (LOW-END PC) MOD GUIDE
+================================================================================
+This profile is ALREADY pre-trimmed for low-end PCs (all heavy visual/shader
+mods and server-only mods have already been removed).
+
+--- VERSION & SYSTEM REQUIREMENTS ---
+- Minecraft Version:  1.21.1
+- Mod Loader:         Fabric Loader 0.20.1 (minimum required: 0.18.2+)
+- Java Version:       Java 21 (64-bit)
+- Recommended RAM:    4 GB - 6 GB (minimum 4 GB; do not exceed 8 GB)
+
+Total mods currently in this profile: 70
+- All 70 mods in mods/ are on the Never Remove List (required for the server,
+  FPS/RAM optimization, atmosphere/audio, or core QoL experience).
+- Only optional resource packs remain in the May Remove List below.
+
+
+================================================================================
+                                REMOVED LIST
+  (Mods & resource packs removed from the full Jadid pack for Low-End PCs —
+   you can re-add any of the Client-Side ones if your PC can handle them!)
+================================================================================
+
+--- CLIENT-SIDE VISUAL / SHADER / QoL MODS (Safe to re-add if desired) ---
+
+Iris Shaders (iris-fabric-1.8.14-beta.1+mc1.21.1.jar) [2.66 MB] = Enables Minecraft shaders. Heavy on GPU/RAM even when idle.
+
+Enhanced Celestials 2: Shaders (Enhanced-Celestials-2-Shaders-Fabric-1.21.1-2.0.0.4.jar) [114 KB] = Makes Blood Moon / Harvest Moon / Blue Moon skies work with shaders. [Requires Iris Shaders!]
+
+Entity Model Features / EMF (entity_model_features-3.3.16-1.21-fabric.jar) [657 KB] = Loads custom 3D animated mob models (needed for Fresh Animations & Fresh Moves). [Requires ETF below!]
+
+Entity Texture Features / ETF (entity_texture_features-7.2.9-1.21-fabric.jar) [794 KB] = Adds blinking eyes, glowing mob eyes, and custom mob textures. Needed by EMF.
+
+NotEnoughAnimations (notenoughanimations-fabric-1.12.8-mc1.21.1.jar) [1.79 MB] = Adds extra 3rd-person player animations (eating, drinking, holding maps, rowing, etc.).
+
+Inventory Profiles Next (InventoryProfilesNext-fabric-1.21.1-2.2.6.jar) [1.27 MB] = Adds 1-click inventory/chest sorting buttons, auto tool-swap, and gear sets. (Note: Jadid already has a built-in middle-click inventory/chest sorter!) [Requires libIPN below!]
+
+libIPN (libIPN-fabric-1.21.1-6.6.3.jar) [621 KB] = Library required ONLY if you re-add Inventory Profiles Next.
+
+YetAnotherConfigLib / YACL (yet_another_config_lib_v3-3.8.2+1.21.1-fabric.jar) [1.08 MB] = Optional UI library for in-game Mod Menu config screens (used by Friends&Foes / Leawind's Third Person).
+
+--- REMOVED RESOURCE PACKS (Re-add into resourcepacks/ if desired) ---
+
+FreshAnimations_v1.11.2_1.20+.zip [725 KB] = Smooth custom animations for vanilla mobs. [Requires EMF & ETF above; noticeable FPS impact.]
+
+-1.21.2 Fresh Moves v3.1 (With Animated Eyes).zip [314 KB] = Animated player eyes and smooth player movement. [Requires EMF & ETF above.]
+
+Icon Xaero's 1.23.zip [19.34 MB] = High-res custom mob icons for Xaero's Minimap & World Map. Removed to save RAM/load time.
+
+--- SERVER-ONLY / UNUSED MODS (No need to re-add on a multiplayer client) ---
+
+Chunky (Chunky-Fabric-1.4.23.jar) [335 KB] = Server chunk pre-generator (only needed on the server or for singleplayer world pre-gen).
+
+SkinRestorer (skinrestorer-2.11.1+1.21-fabric.jar) [285 KB] = Server-side skin restoration (only needed on the server).
+
+Placeholder API (placeholder-api-2.4.2+1.21.jar) [227 KB] = Unused server text-formatting library (not required by any mod in this pack).
+
+
+================================================================================
+                               MAY REMOVE LIST
+          (Optional resource pack in the resourcepacks/ folder)
+================================================================================
+
+Simply Swords Reforged v1.zip [1.16 MB] = Upgraded high-detail weapon textures for Simply Swords. Very lightweight; optional to remove if you prefer default weapon textures.
+
+
+================================================================================
+                              NEVER REMOVE LIST
+  (All 70 mods — required for server login, FPS/RAM, audio, or QoL)
+================================================================================
+
+--- CORE MODPACK & FABRIC ---
+
+Jadid (jadid-1.0.0.jar) [262 KB] = Custom core mod for this pack: Floating Sky Sanctuary, NPCs & dialogues, custom [J] Quest Journal, smooth [C] zoom, middle-click inventory/chest sorter, falling/regrowing trees, Sanity % HUD, and 20-day Lunar Event grace period.
+
+Fabric API (fabric-api-0.116.19+1.21.1.jar) [2.34 MB] = Core Fabric modding API required by almost every mod in the pack.
+
+Fabric Language Kotlin (fabric-language-kotlin-1.14.4+kotlin.2.5.0.jar) [7.96 MB] = Kotlin runtime library required by Bosses of Mass Destruction, Fzzy Config, Simply Swords, etc.
+
+--- FPS & RAM PERFORMANCE BOOSTERS (KEEP — these MAKE your game faster!) ---
+
+Sodium (sodium-fabric-0.8.15+mc1.21.1.jar) [1.51 MB] = Massive rendering engine overhaul that multiplies FPS and reduces stutter.
+
+Lithium (lithium-fabric-0.15.4+mc1.21.1.jar) [779 KB] = Optimizes game physics, mob AI, and chunk ticking with zero vanilla changes.
+
+ImmediatelyFast (ImmediatelyFast-Fabric-1.6.15+1.21.1.jar) [334 KB] = Speeds up rendering of HUDs, entities, text, and inventories for smoother FPS.
+
+EntityCulling (entityculling-fabric-1.12.3-mc1.21.1.jar) [1.47 MB] = Skips rendering mobs and chests hidden behind walls (huge FPS saver in Lost Cities!).
+
+FerriteCore (ferritecore-7.0.3-fabric.jar) [121 KB] = Heavily reduces Minecraft's RAM usage.
+
+ModernFix (modernfix-fabric-5.25.1+mc1.21.1.jar) [460 KB] = Speeds up game launch times, lowers RAM usage, and fixes memory leaks.
+
+Dynamic FPS (dynamic-fps-3.11.4+minecraft-1.21.0-fabric.jar) [212 KB] = Lowers FPS while Minecraft is minimized/unfocused to save GPU/CPU and battery.
+
+--- ATMOSPHERE, AUDIO & SURVIVAL (Keep for the core Jadid experience) ---
+
+Sound Physics Remastered (sound-physics-remastered-fabric-1.21.1-1.5.5.jar) [204 KB] = Realistic echoes, muffled sounds through walls, and immersive cave/ruin reverb acoustics.
+
+Simple Voice Chat (voicechat-fabric-1.21.1-2.6.22.jar) [5.12 MB] = In-game proximity voice chat & voice groups. Integrates directly with Sound Physics Remastered so friends' voices echo in caves and muffle behind walls!
+
+Sanity: Renewed (SanityRenewed-21.1.4-mc1.21.1-fabric.jar) [5.76 MB] = Adds the Sanity survival mechanic (brain icon HUD) affected by darkness, campfires, rest, and surroundings. Required by server.
+
+From The Fog (From-The-Fog-1.21-1.21.1-v1.9.4-Forge-Fabric.jar) [4.43 MB] = Adds rare world events and mysterious sightings. Required by server.
+
+Somber (somber-horror-1.0.0.jar) [1.56 MB] = Adds atmospheric world entities and rare encounters. Required by server.
+
+Weeping Angels (fabric-weeping_angels-mc1.21-v1.0.5.jar) [3.33 MB] = Adds unique stone statue mobs with special behavior. Required by server.
+
+--- QUALITY OF LIFE & CAMERA (Keep for the intended Jadid feel) ---
+
+Leawind's Third Person (leawind_third_person-2.3.0-mc1.21-1.21.1-fabric.jar) [433 KB] = Smooth over-the-shoulder F5 third-person camera with crosshair aiming.
+
+Mouse Tweaks (MouseTweaks-fabric-mc1.21-2.26.jar) [74 KB] = Lets you drag-click and scroll-wheel items smoothly in chests and inventories.
+
+Controlling (Controlling-fabric-1.21.1-19.0.7.jar) [82 KB] = Adds a search bar and key-conflict filter to the Controls/Keybinds menu.
+
+Searchables (Searchables-fabric-1.21.1-1.0.2.jar) [78 KB] = Library required by Controlling.
+
+--- WORLD GENERATION, STRUCTURES & EVENTS (Required by server) ---
+
+Dungeons and Taverns (dungeons-and-taverns-v4.4.4.jar) [23.71 MB] = Adds dozens of custom dungeons, taverns, strongholds, and overhauled vanilla structures.
+
+Terralith (Terralith_1.21.x_v2.6.2.jar) [2.68 MB] = Overhauls Overworld terrain with 90+ breathtaking biomes and custom caves.
+
+Lost City (lostcities-1.2.0+1.21-1.21.1.jar) [1.34 MB] = Generates ruined post-apocalyptic cities, highways, subways, and skyscrapers.
+
+Enhanced Celestials 2: Core (Enhanced-Celestials-2-Core-Fabric-1.21.1-2.0.3.4.jar) [1017 KB] = Core engine for special lunar night events (Blood Moon, Harvest Moon, Blue Moon).
+
+Enhanced Celestials 2: Default Lunar Events (Enhanced-Celestials-2-Default-Lunar-Events-Fabric-1.21.1-2.0.1.4.jar) [1.44 MB] = Adds the actual Blood Moon, Harvest Moon, and Blue Moon events and mob buffs.
+
+Lootr (lootr-fabric-1.21.1-1.11.38.127.jar) [1.06 MB] = Gives every player their own private loot inside dungeon/structure chests so friends don't empty chests before others arrive.
+
+--- DINOSAURS, BOSSES & MOBS (Required by server) ---
+
+Jurassic Revived (jurassicrevived-fabricmc-0.215.0+mc1.21.1.jar) [18.23 MB] = Adds dinosaurs, fossils, DNA machines, and prehistoric creatures across the world.
+
+Archies Dinosaurs (ec_ad-fabric-1.21.1-1.0.8.jar) [8.23 MB] = Adds additional prehistoric dinosaurs and wildlife.
+
+Bosses of Mass Destruction (BOMD-1.10.2-1.21.1.jar) [2.56 MB] = Adds major endgame bosses (Night Lich, Obsidilith, Nether Gauntlet, Void Blossom) with unique arenas and loot.
+
+Friends&Foes (friendsandfoes-fabric-5.0.7+mc1.21.1.jar) [5.06 MB] = Adds outvoted Minecraft mobs (Copper Golem, Moobloom, Glare, Wildfire, Iceologer, etc.) and structures.
+
+Mutant Monsters (MutantMonsters-v21.1.1-1.21.1-Fabric.jar) [1.26 MB] = Adds giant mutant versions of Zombies, Skeletons, Creepers, and Endermen with unique attacks and drops.
+
+EldritchMobs (eldritch-mobs-1.16.4.jar) [820 KB] = Occasionally spawns elite/ultra/eldritch buffed monsters with special abilities and extra loot.
+
+SIHYWTCAMD (sihywtcamd-1.11.1+1.21.jar) [1.39 MB] = "So I Heard You Were Talking Crap About Minecraft's Difficulty" — smarter, tougher vanilla mobs with new tactics.
+
+--- WEAPONS, COMBAT, RPG & PROGRESSION (Required by server) ---
+
+Simply Swords (simplyswords-fabric-1.70.2-1.21.1.jar) [15.46 MB] = Adds dozens of new weapon types (katanas, claymores, spears, glaives, twinblades) and unique legendary weapons.
+
+Simply Tooltips (SimplyTooltips-fabric-0.1.5.jar) [5.26 MB] = Custom styled weapon tooltips. [Hard dependency of Simply Swords — removing it crashes the game!]
+
+Mythic Metals (mythicmetals-0.24.6+1.21.jar) [3.2 MB] = Adds new fantasy ores, alloys, armor sets, and high-tier tools/weapons.
+
+Alloy Forgery (alloy-forgery-2.4.1+1.21.jar) [295 KB] = Adds multiblock Alloy Forges used to smelt Mythic Metals ores and alloys.
+
+Better Combat (bettercombat-fabric-2.4.0+1.21.1.jar) [908 KB] = Overhauls melee combat with weapon combos, dual-wielding, and accurate weapon reach/hitboxes.
+
+Combat Roll (combat_roll-fabric-2.0.6+1.21.1.jar) [188 KB] = Adds a stamina-based dodge roll keybind for combat.
+
+LevelZ (levelz-2.0.14.jar) [383 KB] = RPG skill leveling system (Strength, Defense, Mining, Archery, Alchemy, etc.) that unlocks gear and perks.
+
+Questlog (questlog-fabric-1.21.1-3.6.0.jar) [552 KB] = Backend quest engine powering all 141 Jadid quests, rewards, and progression tracking.
+
+Hardcore Revival (hardcorerevival-fabric-1.21.1-21.1.22.jar) [250 KB] = Puts knocked-out players into a downed state so teammates can revive them before they die.
+
+You're in Grave Danger (youre-in-grave-danger-fabric-2.4.18.jar) [812 KB] = Spawns a safe gravestone holding your items when you die so your gear doesn't despawn.
+
+--- TRAVEL, FOOD, MAPS & MULTIPLAYER TOOLS (Required by server / gameplay) ---
+
+Farmer's Delight (FarmersDelight-1.21.1-3.3.6+refabricated.jar) [3.09 MB] = Adds cooking pots, cutting boards, crops, knives, and hearty meals with buffs.
+
+Immersive Aircraft (immersive_aircraft-fabric-1.7.0+1.21.1.jar) [2.43 MB] = Adds craftable airships, biplanes, gyrodynes, and quadcopters for exploring the world.
+
+Automobility (automobility-0.5.0.h+1.21.1-fabric.jar) [1.26 MB] = Adds customizable drivable cars, frames, engines, and wheels.
+
+Traveler's Backpack (travelersbackpack-fabric-1.21.1-10.1.40.jar) [1.46 MB] = Adds wearable backpacks with sleeping bags, fluid tanks, and extra inventory slots.
+
+Waystones (waystones-fabric-1.21.1-21.1.48.jar) [1.23 MB] = Adds teleportation waystones (including the Sanctuary of Jadid Waystone) and warp scrolls.
+
+Open Parties and Claims (open-parties-and-claims-fabric-1.21.1-0.34.1.jar) [2.04 MB] = Lets friends form multiplayer parties and claim/protect base chunks from griefing and explosions.
+
+Xaero's Minimap (xaerominimap-fabric-1.21.1-26.6.0.jar) [2.13 MB] = Minimap with waypoints, death markers, and party/claim integration.
+
+Xaero's World Map (xaeroworldmap-fabric-1.21.1-1.47.0.jar) [1.39 MB] = Full-screen zoomable world map synced with Xaero's Minimap and Open Parties & Claims.
+
+EMI (emi-1.1.24+1.21.1+fabric.jar) [1.05 MB] = Recipe & item viewer sidebar in your inventory (essential for learning modded crafting recipes).
+
+Jade (Jade-1.21.1-Fabric-15.10.6.jar) [723 KB] = Shows the name, health, tool needed, and contents of whatever block or mob you look at.
+
+Jade Addons (JadeAddons-1.21.1-Fabric-6.0.3.jar) [39 KB] = Adds extra Jade tooltip compatibility for modded blocks and entities.
+
+--- REQUIRED LIBRARIES & DEPENDENCIES (Removing any of these CRASHES the game!) ---
+
+Architectury (architectury-13.0.12-fabric.jar) [587 KB] = Core library required by Jurassic Revived, Sanity: Renewed, Simply Swords, etc.
+
+Astemir Re-Lib (astemirlib_re-1.21.1-fabric-1.2.988-SNAPSHOT.jar) [1.11 MB] = Core animation/entity library required by Archies Dinosaurs.
+
+Balm (balm-fabric-1.21.1-21.0.68.jar) [789 KB] = Core library required by Waystones and Hardcore Revival.
+
+Cardinal Components API (cardinal-components-api-6.1.3.jar) [224 KB] = Data storage library required by Bosses of Mass Destruction, EldritchMobs, Mythic Metals, Traveler's Backpack.
+
+Cloth Config v15 (cloth-config-15.0.140-fabric.jar) [1.1 MB] = Config library required by Better Combat, Combat Roll, LevelZ, Lootr, Jurassic Revived, Traveler's Backpack, YIGD, BOMD, EldritchMobs.
+
+CorgiLib (Corgilib-Fabric-1.21.1-5.0.0.10.jar) [677 KB] = Core library required by Enhanced Celestials 2.
+
+Data Anchor (Data_Anchor-fabric-1.21.1-2.0.0.18.jar) [123 KB] = Data sync library required by Enhanced Celestials 2.
+
+Forge Config API Port (ForgeConfigAPIPort-v21.1.6-1.21.1-Fabric.jar) [618 KB] = Config library required by Lost City, Sanity: Renewed, Weeping Angels, Open Parties & Claims, Puzzles Lib.
+
+Fzzy Config (fzzy_config-0.7.7+1.21.jar) [2.28 MB] = Config library required by Simply Swords and Simply Tooltips.
+
+GeckoLib 4 (geckolib-fabric-1.21.1-4.9.6.jar) [653 KB] = 3D entity animation engine required by Jurassic Revived, Sanity: Renewed, and Bosses of Mass Destruction.
+
+LibZ (libz-1.2.0.jar) [113 KB] = Core library required by LevelZ.
+
+Lithostitched (lithostitched-1.8.1-fabric-21.1.jar) [992 KB] = Worldgen library required by Terralith.
+
+Mod Menu (modmenu-11.0.5.jar) [953 KB] = Mod list menu. [Hard dependency of Jurassic Revived — removing it crashes the game!]
+
+oωo / owo-lib (owo-lib-0.12.15.4+1.21.jar) [1.13 MB] = Core library required by Mythic Metals and Alloy Forgery.
+
+Player Animator (player-animation-lib-fabric-2.0.4+1.21.1.jar) [200 KB] = Player animation library required by Better Combat and Combat Roll.
+
+Puzzles Lib (puzzleslib-v21.1.66-mc1.21.1+fabric.jar) [1.44 MB] = Core library required by Mutant Monsters.

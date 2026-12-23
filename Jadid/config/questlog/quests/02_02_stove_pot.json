@@ -1,0 +1,54 @@
+{
+    "chapter":  "questlog:homestead",
+    "sort_order":  2,
+    "order":  2,
+    "left_panel_width":  235,
+    "right_panel_width":  240,
+    "panel_height":  175,
+    "title":  "Warmth of the Hearth",
+    "description":  "Set a Stove and a Cooking Pot in your shelter. Warm meals steady both body and mind against the wilds.",
+    "icon":  {
+                 "item":  "farmersdelight:cooking_pot"
+             },
+    "prerequisites":  [
+
+                      ],
+    "objectives":  [
+                       {
+                           "type":  "questlog:quest_complete",
+                           "quest":  "questlog:02_01_knife_board",
+                           "name":  "§cPrerequisite: §rHunter\u0027s Cut §7(III. Hearth \u0026 Craft)"
+                       },
+                       {
+                           "type":  "questlog:item_obtain",
+                           "item":  "farmersdelight:stove",
+                           "required_amount":  1,
+                           "name":  "Craft a Stove"
+                       },
+                       {
+                           "type":  "questlog:item_obtain",
+                           "item":  "farmersdelight:cooking_pot",
+                           "required_amount":  1,
+                           "name":  "Craft a Cooking Pot"
+                       }
+                   ],
+    "rewards":  [
+                    {
+                        "type":  "questlog:item",
+                        "item":  "farmersdelight:onion",
+                        "count":  8
+                    },
+                    {
+                        "type":  "questlog:item",
+                        "item":  "minecraft:bowl",
+                        "count":  16
+                    },
+                    {
+                        "type":  "questlog:experience",
+                        "experience":  375
+                    }
+                ],
+    "repeatable":  false,
+    "toast_on_unlock":  false,
+    "toast_on_complete":  true
+}

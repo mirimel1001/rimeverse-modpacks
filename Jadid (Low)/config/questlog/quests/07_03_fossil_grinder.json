@@ -1,0 +1,43 @@
+{
+    "chapter":  "questlog:dinos",
+    "sort_order":  3,
+    "order":  3,
+    "left_panel_width":  235,
+    "right_panel_width":  240,
+    "panel_height":  175,
+    "title":  "Marrow of the Past",
+    "description":  "Craft a Fossil Grinder to draw viable remnants from cleaned prehistoric bones.",
+    "icon":  {
+                 "item":  "jurassicrevived:fossil_grinder"
+             },
+    "prerequisites":  [
+
+                      ],
+    "objectives":  [
+                       {
+                           "type":  "questlog:quest_complete",
+                           "quest":  "questlog:07_02_fossil_cleaner",
+                           "name":  "§cPrerequisite: §rBrushing Away the Dust §7(VIII. Echoes of Amber)"
+                       },
+                       {
+                           "type":  "questlog:item_obtain",
+                           "item":  "jurassicrevived:fossil_grinder",
+                           "required_amount":  1,
+                           "name":  "Craft a Fossil Grinder"
+                       }
+                   ],
+    "rewards":  [
+                    {
+                        "type":  "questlog:item",
+                        "item":  "minecraft:diamond",
+                        "count":  3
+                    },
+                    {
+                        "type":  "questlog:experience",
+                        "experience":  750
+                    }
+                ],
+    "repeatable":  false,
+    "toast_on_unlock":  false,
+    "toast_on_complete":  true
+}

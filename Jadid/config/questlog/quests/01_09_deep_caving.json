@@ -1,0 +1,38 @@
+{
+    "chapter":  "questlog:main",
+    "sort_order":  21,
+    "order":  21,
+    "left_panel_width":  235,
+    "right_panel_width":  240,
+    "panel_height":  175,
+    "title":  "Beneath the Slate",
+    "description":  "Descend past the shallow stone into the cold Deepslate below. Carve out 32 Deepslate where the rarest veins sleep.",
+    "icon":  {
+                 "item":  "minecraft:deepslate"
+             },
+    "prerequisites":  [
+
+                      ],
+    "objectives":  [
+                       {
+                           "type":  "questlog:block_mine",
+                           "block":  "minecraft:deepslate",
+                           "required_amount":  32,
+                           "name":  "Mine 32 Deepslate"
+                       }
+                   ],
+    "rewards":  [
+                    {
+                        "type":  "questlog:item",
+                        "item":  "minecraft:golden_carrot",
+                        "count":  12
+                    },
+                    {
+                        "type":  "questlog:experience",
+                        "experience":  330
+                    }
+                ],
+    "repeatable":  false,
+    "toast_on_unlock":  false,
+    "toast_on_complete":  true
+}

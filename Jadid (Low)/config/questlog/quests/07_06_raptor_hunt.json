@@ -1,0 +1,43 @@
+{
+    "chapter":  "questlog:dinos",
+    "sort_order":  6,
+    "order":  6,
+    "left_panel_width":  235,
+    "right_panel_width":  240,
+    "panel_height":  175,
+    "title":  "Stalkers of the Canopy",
+    "description":  "Not all ancient beasts stayed buried. Survive the jungles and fell 2 wild Velociraptors.",
+    "icon":  {
+                 "item":  "jurassicrevived:velociraptor_spawn_egg"
+             },
+    "prerequisites":  [
+
+                      ],
+    "objectives":  [
+                       {
+                           "type":  "questlog:quest_complete",
+                           "quest":  "questlog:07_01_amber",
+                           "name":  "§cPrerequisite: §rFrozen in Time §7(VIII. Echoes of Amber)"
+                       },
+                       {
+                           "type":  "questlog:entity_kill",
+                           "entity":  "jurassicrevived:velociraptor",
+                           "required_amount":  2,
+                           "name":  "Defeat 2 Velociraptors"
+                       }
+                   ],
+    "rewards":  [
+                    {
+                        "type":  "questlog:item",
+                        "item":  "jurassicrevived:mosquito_in_amber",
+                        "count":  3
+                    },
+                    {
+                        "type":  "questlog:experience",
+                        "experience":  1050
+                    }
+                ],
+    "repeatable":  false,
+    "toast_on_unlock":  false,
+    "toast_on_complete":  true
+}

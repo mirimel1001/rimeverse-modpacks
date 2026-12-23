@@ -1,0 +1,54 @@
+{
+    "chapter":  "questlog:ruins",
+    "sort_order":  3,
+    "order":  3,
+    "left_panel_width":  235,
+    "right_panel_width":  240,
+    "panel_height":  175,
+    "title":  "Relics of the Fallen",
+    "description":  "Enter an overgrown abandoned city or glass dome, brave its cellars and subways, and recover 4 Iron Blocks and 2 Gold Blocks.",
+    "icon":  {
+                 "item":  "minecraft:cracked_stone_bricks"
+             },
+    "prerequisites":  [
+
+                      ],
+    "objectives":  [
+                       {
+                           "type":  "questlog:item_obtain",
+                           "item":  "minecraft:iron_block",
+                           "required_amount":  4,
+                           "name":  "Gather 4 Iron Blocks"
+                       },
+                       {
+                           "type":  "questlog:item_obtain",
+                           "item":  "minecraft:gold_block",
+                           "required_amount":  2,
+                           "name":  "Gather 2 Gold Blocks"
+                       }
+                   ],
+    "rewards":  [
+                    {
+                        "type":  "questlog:item",
+                        "item":  "waystones:waystone",
+                        "count":  1
+                    },
+                    {
+                        "type":  "questlog:item",
+                        "item":  "mythicmetals:durasteel_ingot",
+                        "count":  6
+                    },
+                    {
+                        "type":  "questlog:item",
+                        "item":  "simplyswords:runic_tablet",
+                        "count":  1
+                    },
+                    {
+                        "type":  "questlog:experience",
+                        "experience":  900
+                    }
+                ],
+    "repeatable":  false,
+    "toast_on_unlock":  false,
+    "toast_on_complete":  true
+}

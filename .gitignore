@@ -1,0 +1,44 @@
+# ==============================================================================
+# Rimeverse Minecraft Modpacks — Whitelist .gitignore
+# Ignores EVERYTHING in profiles/ by default, and ONLY tracks the exact
+# modpack folders & subfolders (mods, config, resourcepacks, Guide.txt) you list!
+# ==============================================================================
+
+# Ignore everything by default
+*
+
+# Always track this .gitignore and README.md
+!.gitignore
+!README.md
+
+# ------------------------------------------------------------------------------
+# PACK 1: Jadid (High-End)
+# ------------------------------------------------------------------------------
+!Jadid/
+Jadid/*
+!Jadid/mods/
+!Jadid/mods/**
+!Jadid/config/
+!Jadid/config/**
+!Jadid/resourcepacks/
+!Jadid/resourcepacks/**
+!Jadid/options.txt
+
+# ------------------------------------------------------------------------------
+# PACK 2: Jadid (Low-End)
+# ------------------------------------------------------------------------------
+!Jadid (Low)/
+Jadid (Low)/*
+!Jadid (Low)/mods/
+!Jadid (Low)/mods/**
+!Jadid (Low)/config/
+!Jadid (Low)/config/**
+!Jadid (Low)/resourcepacks/
+!Jadid (Low)/resourcepacks/**
+!Jadid (Low)/Guide.txt
+!Jadid (Low)/options.txt
+
+# Never commit transient/cache files inside config/
+**/username-cache.json
+**/*.bak
+**/*.tmp

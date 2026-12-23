@@ -1,0 +1,10 @@
+{
+    "default_chapter":  true,
+    "name":  "I. The Awakening",
+    "icon":  {
+                 "item":  "minecraft:crafting_table"
+             },
+    "hidden":  false,
+    "order":  1,
+    "sort_order":  1
+}

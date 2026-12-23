@@ -1,0 +1,49 @@
+{
+    "chapter":  "questlog:mastery",
+    "sort_order":  6,
+    "order":  6,
+    "left_panel_width":  235,
+    "right_panel_width":  240,
+    "panel_height":  175,
+    "title":  "Fortune \u0026 Harvest",
+    "description":  "Do not neglect the quieter arts: Farming grants twin breeding and extra crops, Cooking makes meals more filling, Bartering lowers villager prices, and Luck raises loot quality and crit chance.",
+    "icon":  {
+                 "item":  "minecraft:emerald"
+             },
+    "prerequisites":  [
+
+                      ],
+    "objectives":  [
+                       {
+                           "type":  "questlog:item_obtain",
+                           "item":  "minecraft:bread",
+                           "required_amount":  12,
+                           "name":  "Obtain 12 Bread"
+                       },
+                       {
+                           "type":  "questlog:item_obtain",
+                           "item":  "minecraft:emerald",
+                           "required_amount":  8,
+                           "name":  "Obtain 8 Emeralds"
+                       }
+                   ],
+    "rewards":  [
+                    {
+                        "type":  "questlog:item",
+                        "item":  "minecraft:experience_bottle",
+                        "count":  24
+                    },
+                    {
+                        "type":  "questlog:item",
+                        "item":  "minecraft:golden_carrot",
+                        "count":  8
+                    },
+                    {
+                        "type":  "questlog:experience",
+                        "experience":  900
+                    }
+                ],
+    "repeatable":  false,
+    "toast_on_unlock":  false,
+    "toast_on_complete":  true
+}

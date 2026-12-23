@@ -1,0 +1,10 @@
+{
+    "default_chapter":  false,
+    "name":  "Path of the Hero",
+    "icon":  {
+                 "item":  "minecraft:nether_star"
+             },
+    "hidden":  false,
+    "order":  0,
+    "sort_order":  0
+}

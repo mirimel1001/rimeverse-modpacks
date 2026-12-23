@@ -1,0 +1,48 @@
+{
+    "chapter":  "questlog:ruins",
+    "sort_order":  4,
+    "order":  4,
+    "left_panel_width":  235,
+    "right_panel_width":  240,
+    "panel_height":  175,
+    "title":  "The Sunken Citadel",
+    "description":  "Breach an Ocean Monument and slay an Elder Guardian to break its curse upon the waters.",
+    "icon":  {
+                 "item":  "minecraft:sponge"
+             },
+    "prerequisites":  [
+
+                      ],
+    "objectives":  [
+                       {
+                           "type":  "questlog:entity_kill",
+                           "entity":  "minecraft:elder_guardian",
+                           "required_amount":  1,
+                           "name":  "Defeat an Elder Guardian"
+                       }
+                   ],
+    "rewards":  [
+                    {
+                        "type":  "questlog:item",
+                        "item":  "minecraft:sponge",
+                        "count":  8
+                    },
+                    {
+                        "type":  "questlog:item",
+                        "item":  "minecraft:prismarine_crystals",
+                        "count":  32
+                    },
+                    {
+                        "type":  "questlog:item",
+                        "item":  "simplyswords:contained_remnant",
+                        "count":  1
+                    },
+                    {
+                        "type":  "questlog:experience",
+                        "experience":  1200
+                    }
+                ],
+    "repeatable":  false,
+    "toast_on_unlock":  false,
+    "toast_on_complete":  true
+}

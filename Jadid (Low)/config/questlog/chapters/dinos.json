@@ -1,0 +1,10 @@
+{
+    "default_chapter":  false,
+    "name":  "VIII. Echoes of Amber",
+    "icon":  {
+                 "item":  "jurassicrevived:amber_ore"
+             },
+    "hidden":  false,
+    "order":  8,
+    "sort_order":  8
+}

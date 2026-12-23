@@ -1,0 +1,43 @@
+{
+    "chapter":  "questlog:dinos",
+    "sort_order":  7,
+    "order":  7,
+    "left_panel_width":  235,
+    "right_panel_width":  240,
+    "panel_height":  175,
+    "title":  "Horned Titan",
+    "description":  "Bring a Triceratops Egg into the world through your sanctum of ancient life.",
+    "icon":  {
+                 "item":  "jurassicrevived:triceratops_egg"
+             },
+    "prerequisites":  [
+
+                      ],
+    "objectives":  [
+                       {
+                           "type":  "questlog:quest_complete",
+                           "quest":  "questlog:07_05_calcification",
+                           "name":  "§cPrerequisite: §rShell of Rebirth §7(VIII. Echoes of Amber)"
+                       },
+                       {
+                           "type":  "questlog:item_obtain",
+                           "item":  "jurassicrevived:triceratops_egg",
+                           "required_amount":  1,
+                           "name":  "Create a Triceratops Egg"
+                       }
+                   ],
+    "rewards":  [
+                    {
+                        "type":  "questlog:item",
+                        "item":  "minecraft:hay_block",
+                        "count":  16
+                    },
+                    {
+                        "type":  "questlog:experience",
+                        "experience":  1350
+                    }
+                ],
+    "repeatable":  false,
+    "toast_on_unlock":  false,
+    "toast_on_complete":  true
+}

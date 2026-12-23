@@ -1,0 +1,64 @@
+{
+    "chapter":  "questlog:arsenal",
+    "sort_order":  7,
+    "order":  7,
+    "left_panel_width":  235,
+    "right_panel_width":  240,
+    "panel_height":  175,
+    "title":  "Whispers of the Abyss",
+    "description":  "Hunt 15 Wither Skeletons in the charred fortresses to unlock a dark relic of soul and shadow.",
+    "icon":  {
+                 "item":  "simplyswords:soulrender"
+             },
+    "prerequisites":  [
+
+                      ],
+    "objectives":  [
+                       {
+                           "type":  "questlog:entity_kill",
+                           "entity":  "minecraft:wither_skeleton",
+                           "required_amount":  15,
+                           "name":  "Defeat 15 Wither Skeletons"
+                       }
+                   ],
+    "rewards":  [
+                    {
+                        "type":  "questlog:choice",
+                        "pick_count":  1,
+                        "choices":  [
+                                        {
+                                            "type":  "questlog:item",
+                                            "item":  "simplyswords:shadowsting",
+                                            "count":  1
+                                        },
+                                        {
+                                            "type":  "questlog:item",
+                                            "item":  "simplyswords:soulrender",
+                                            "count":  1
+                                        },
+                                        {
+                                            "type":  "questlog:item",
+                                            "item":  "simplyswords:wraithfang",
+                                            "count":  1
+                                        }
+                                    ]
+                    },
+                    {
+                        "type":  "questlog:item",
+                        "item":  "simplyswords:netherfused_gem",
+                        "count":  1
+                    },
+                    {
+                        "type":  "questlog:item",
+                        "item":  "minecraft:netherite_upgrade_smithing_template",
+                        "count":  1
+                    },
+                    {
+                        "type":  "questlog:experience",
+                        "experience":  1575
+                    }
+                ],
+    "repeatable":  false,
+    "toast_on_unlock":  false,
+    "toast_on_complete":  true
+}

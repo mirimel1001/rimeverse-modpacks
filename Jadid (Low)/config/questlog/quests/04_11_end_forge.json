@@ -1,0 +1,59 @@
+{
+    "chapter":  "questlog:forge",
+    "sort_order":  11,
+    "order":  11,
+    "left_panel_width":  235,
+    "right_panel_width":  240,
+    "panel_height":  175,
+    "title":  "Crucible of the Void",
+    "description":  "Raise an End Stone Bricks Forge Controller and temper 6 Hallowed Ingots.",
+    "icon":  {
+                 "item":  "alloy_forgery:end_stone_bricks_forge_controller"
+             },
+    "prerequisites":  [
+
+                      ],
+    "objectives":  [
+                       {
+                           "type":  "questlog:quest_complete",
+                           "quest":  "questlog:04_10_blackstone_forge",
+                           "name":  "§cPrerequisite: §rHellfire Crucible §7(V. The Deep Forge)"
+                       },
+                       {
+                           "type":  "questlog:item_obtain",
+                           "item":  "alloy_forgery:end_stone_bricks_forge_controller",
+                           "required_amount":  1,
+                           "name":  "Craft an End Stone Bricks Forge Controller"
+                       },
+                       {
+                           "type":  "questlog:item_obtain",
+                           "item":  "mythicmetals:hallowed_ingot",
+                           "required_amount":  6,
+                           "name":  "Obtain 6 Hallowed Ingots"
+                       }
+                   ],
+    "rewards":  [
+                    {
+                        "type":  "questlog:item",
+                        "item":  "mythicmetals:mythril_ingot",
+                        "count":  6
+                    },
+                    {
+                        "type":  "questlog:item",
+                        "item":  "mythicmetals:orichalcum_ingot",
+                        "count":  6
+                    },
+                    {
+                        "type":  "questlog:item",
+                        "item":  "simplyswords:empowered_remnant",
+                        "count":  1
+                    },
+                    {
+                        "type":  "questlog:experience",
+                        "experience":  2100
+                    }
+                ],
+    "repeatable":  false,
+    "toast_on_unlock":  false,
+    "toast_on_complete":  true
+}

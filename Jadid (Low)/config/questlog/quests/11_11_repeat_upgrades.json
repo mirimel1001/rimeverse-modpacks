@@ -1,0 +1,76 @@
+{
+    "chapter":  "questlog:arsenal",
+    "sort_order":  11,
+    "order":  11,
+    "left_panel_width":  235,
+    "right_panel_width":  240,
+    "panel_height":  175,
+    "title":  "Bounty of the Runesmith",
+    "description":  "[Repeatable] Thin the monsters of the night - defeat 20 Zombies, 15 Skeletons, and 5 Endermen - and choose an upgrade relic from the Runesmith\u0027s vault.",
+    "icon":  {
+                 "item":  "simplyswords:runefused_gem"
+             },
+    "prerequisites":  [
+
+                      ],
+    "objectives":  [
+                       {
+                           "type":  "questlog:entity_kill",
+                           "entity":  "minecraft:zombie",
+                           "required_amount":  20,
+                           "name":  "Defeat 20 Zombies"
+                       },
+                       {
+                           "type":  "questlog:entity_kill",
+                           "entity":  "minecraft:skeleton",
+                           "required_amount":  15,
+                           "name":  "Defeat 15 Skeletons"
+                       },
+                       {
+                           "type":  "questlog:entity_kill",
+                           "entity":  "minecraft:enderman",
+                           "required_amount":  5,
+                           "name":  "Defeat 5 Endermen"
+                       }
+                   ],
+    "rewards":  [
+                    {
+                        "type":  "questlog:choice",
+                        "pick_count":  1,
+                        "choices":  [
+                                        {
+                                            "type":  "questlog:item",
+                                            "item":  "simplyswords:runic_tablet",
+                                            "count":  2
+                                        },
+                                        {
+                                            "type":  "questlog:item",
+                                            "item":  "simplyswords:runefused_gem",
+                                            "count":  2
+                                        },
+                                        {
+                                            "type":  "questlog:item",
+                                            "item":  "simplyswords:netherfused_gem",
+                                            "count":  2
+                                        },
+                                        {
+                                            "type":  "questlog:item",
+                                            "item":  "simplyswords:empowered_remnant",
+                                            "count":  1
+                                        },
+                                        {
+                                            "type":  "questlog:item",
+                                            "item":  "minecraft:netherite_upgrade_smithing_template",
+                                            "count":  1
+                                        }
+                                    ]
+                    },
+                    {
+                        "type":  "questlog:experience",
+                        "experience":  750
+                    }
+                ],
+    "repeatable":  true,
+    "toast_on_unlock":  false,
+    "toast_on_complete":  true
+}

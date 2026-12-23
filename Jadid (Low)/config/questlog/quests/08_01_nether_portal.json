@@ -1,0 +1,42 @@
+{
+    "chapter":  "questlog:nether",
+    "sort_order":  1,
+    "order":  1,
+    "left_panel_width":  235,
+    "right_panel_width":  240,
+    "panel_height":  175,
+    "title":  "Through the Obsidian Gate",
+    "description":  "Raise an obsidian arch, strike the flame, and step into the burning realm of the Nether.",
+    "icon":  {
+                 "item":  "minecraft:obsidian"
+             },
+    "prerequisites":  [
+
+                      ],
+    "objectives":  [
+                       {
+                           "type":  "questlog:visit_dimension",
+                           "dimension":  "minecraft:the_nether",
+                           "name":  "Enter the Nether"
+                       }
+                   ],
+    "rewards":  [
+                    {
+                        "type":  "questlog:item",
+                        "item":  "minecraft:fire_charge",
+                        "count":  8
+                    },
+                    {
+                        "type":  "questlog:item",
+                        "item":  "minecraft:gold_ingot",
+                        "count":  16
+                    },
+                    {
+                        "type":  "questlog:experience",
+                        "experience":  600
+                    }
+                ],
+    "repeatable":  false,
+    "toast_on_unlock":  false,
+    "toast_on_complete":  true
+}

@@ -1,0 +1,49 @@
+{
+    "chapter":  "questlog:forge",
+    "sort_order":  3,
+    "order":  3,
+    "left_panel_width":  235,
+    "right_panel_width":  240,
+    "panel_height":  175,
+    "title":  "Alloy of Ages",
+    "description":  "Fuse Copper and Tin within your Forge to cast 8 Bronze Ingots and a Bronze Helmet.",
+    "icon":  {
+                 "item":  "mythicmetals:bronze_helmet"
+             },
+    "prerequisites":  [
+
+                      ],
+    "objectives":  [
+                       {
+                           "type":  "questlog:quest_complete",
+                           "quest":  "questlog:04_02_stone_forge",
+                           "name":  "§cPrerequisite: §rKindle the Forge §7(V. The Deep Forge)"
+                       },
+                       {
+                           "type":  "questlog:item_obtain",
+                           "item":  "mythicmetals:bronze_helmet",
+                           "required_amount":  1,
+                           "name":  "Craft a Bronze Helmet"
+                       },
+                       {
+                           "type":  "questlog:item_obtain",
+                           "item":  "mythicmetals:bronze_ingot",
+                           "required_amount":  8,
+                           "name":  "Obtain 8 Bronze Ingots"
+                       }
+                   ],
+    "rewards":  [
+                    {
+                        "type":  "questlog:item",
+                        "item":  "mythicmetals:bronze_ingot",
+                        "count":  8
+                    },
+                    {
+                        "type":  "questlog:experience",
+                        "experience":  600
+                    }
+                ],
+    "repeatable":  false,
+    "toast_on_unlock":  false,
+    "toast_on_complete":  true
+}

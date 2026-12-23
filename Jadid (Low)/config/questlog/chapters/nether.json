@@ -1,0 +1,10 @@
+{
+    "default_chapter":  false,
+    "name":  "IX. Ash \u0026 Void",
+    "icon":  {
+                 "item":  "minecraft:blaze_rod"
+             },
+    "hidden":  false,
+    "order":  9,
+    "sort_order":  9
+}

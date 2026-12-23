@@ -1,0 +1,43 @@
+{
+    "chapter":  "questlog:nether",
+    "sort_order":  2,
+    "order":  2,
+    "left_panel_width":  235,
+    "right_panel_width":  240,
+    "panel_height":  175,
+    "title":  "Barter in Gold",
+    "description":  "Harvest 64 Nether Quartz from the brimstone cliffs and learn to bargain with the Piglin clans.",
+    "icon":  {
+                 "item":  "minecraft:crying_obsidian"
+             },
+    "prerequisites":  [
+
+                      ],
+    "objectives":  [
+                       {
+                           "type":  "questlog:quest_complete",
+                           "quest":  "questlog:08_01_nether_portal",
+                           "name":  "§cPrerequisite: §rThrough the Obsidian Gate §7(IX. Ash \u0026 Void)"
+                       },
+                       {
+                           "type":  "questlog:item_obtain",
+                           "item":  "minecraft:quartz",
+                           "required_amount":  64,
+                           "name":  "Obtain 64 Nether Quartz"
+                       }
+                   ],
+    "rewards":  [
+                    {
+                        "type":  "questlog:item",
+                        "item":  "minecraft:gold_block",
+                        "count":  4
+                    },
+                    {
+                        "type":  "questlog:experience",
+                        "experience":  675
+                    }
+                ],
+    "repeatable":  false,
+    "toast_on_unlock":  false,
+    "toast_on_complete":  true
+}

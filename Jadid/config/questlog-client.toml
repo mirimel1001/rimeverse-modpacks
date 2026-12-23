@@ -1,0 +1,35 @@
+[button]
+enabled = false
+showBadge = true
+relativeToInventory = true
+x = 2
+y = -26
+badgeX = 24
+badgeY = 0
+bobbingBadge = true
+[gui]
+mainPanelX = 0
+mainPanelY = 0
+searchBarX = 0
+searchBarY = 0
+chapterButtonsX = 0
+chapterButtonsY = 0
+[colors]
+textColor = 14804462
+titleColor = 15844367
+completedTextColor = 5025616
+failedTextColor = 16733525
+uncollectedTextColor = 16763904
+progressTextColor = 10465224
+hoveredTextColor = 16777215
+searchTextColor = 14804462
+noQuestsColor = 10465224
+hoverFillColor = 1077294172
+toastTitleColor = 15844367
+toastDescriptionColor = 14804462
+[preferences]
+hideCompleted = false
+descriptionsCondensed = false
+completedQuestsLast = false
+uncollectedQuestsFirst = false
+lastOpenChapter = "questlog:main"

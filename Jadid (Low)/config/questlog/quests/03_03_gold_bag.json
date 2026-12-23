@@ -1,0 +1,43 @@
+{
+    "chapter":  "questlog:travel",
+    "sort_order":  3,
+    "order":  3,
+    "left_panel_width":  235,
+    "right_panel_width":  240,
+    "panel_height":  175,
+    "title":  "Gilded Satchel",
+    "description":  "Bind your pack with a Gold Tier Upgrade for wider storage and deeper utility.",
+    "icon":  {
+                 "item":  "travelersbackpack:gold_tier_upgrade"
+             },
+    "prerequisites":  [
+
+                      ],
+    "objectives":  [
+                       {
+                           "type":  "questlog:quest_complete",
+                           "quest":  "questlog:03_02_iron_bag",
+                           "name":  "§cPrerequisite: §rReinforced Pack §7(IV. Roads \u0026 Skies)"
+                       },
+                       {
+                           "type":  "questlog:item_obtain",
+                           "item":  "travelersbackpack:gold_tier_upgrade",
+                           "required_amount":  1,
+                           "name":  "Craft a Gold Tier Upgrade"
+                       }
+                   ],
+    "rewards":  [
+                    {
+                        "type":  "questlog:item",
+                        "item":  "travelersbackpack:magnet_upgrade",
+                        "count":  1
+                    },
+                    {
+                        "type":  "questlog:experience",
+                        "experience":  675
+                    }
+                ],
+    "repeatable":  false,
+    "toast_on_unlock":  false,
+    "toast_on_complete":  true
+}

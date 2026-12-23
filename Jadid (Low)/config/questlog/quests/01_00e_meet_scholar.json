@@ -1,0 +1,38 @@
+{
+    "chapter":  "questlog:main",
+    "sort_order":  14,
+    "order":  14,
+    "left_panel_width":  235,
+    "right_panel_width":  240,
+    "panel_height":  175,
+    "title":  "The Arcane Well",
+    "description":  "Optional Mentor Task (do anytime!): Dig deeper underground to mine 4 Lapis Lazuli, then visit Archmage Layla in the NE Arcane Library Dome (free Level-30 Enchanting Table!) to unlock Mana \u0026 sacred enchantments.",
+    "icon":  {
+                 "item":  "minecraft:enchanting_table"
+             },
+    "prerequisites":  [
+
+                      ],
+    "objectives":  [
+                       {
+                           "type":  "questlog:item_obtain",
+                           "item":  "minecraft:lapis_lazuli",
+                           "required_amount":  4,
+                           "name":  "Gather 4 Lapis Lazuli"
+                       }
+                   ],
+    "rewards":  [
+                    {
+                        "type":  "questlog:item",
+                        "item":  "minecraft:experience_bottle",
+                        "count":  8
+                    },
+                    {
+                        "type":  "questlog:experience",
+                        "experience":  195
+                    }
+                ],
+    "repeatable":  false,
+    "toast_on_unlock":  false,
+    "toast_on_complete":  true
+}

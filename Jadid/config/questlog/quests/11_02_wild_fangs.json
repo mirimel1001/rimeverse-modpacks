@@ -1,0 +1,65 @@
+{
+    "chapter":  "questlog:arsenal",
+    "sort_order":  2,
+    "order":  2,
+    "left_panel_width":  235,
+    "right_panel_width":  240,
+    "panel_height":  175,
+    "title":  "Blades of the Wilds",
+    "description":  "Prove your mettle in the night against 15 Spiders and 15 Zombies to unlock a storied weapon of thorn, venom, or gale.",
+    "icon":  {
+                 "item":  "simplyswords:bramblethorn"
+             },
+    "prerequisites":  [
+
+                      ],
+    "objectives":  [
+                       {
+                           "type":  "questlog:entity_kill",
+                           "entity":  "minecraft:spider",
+                           "required_amount":  15,
+                           "name":  "Defeat 15 Spiders"
+                       },
+                       {
+                           "type":  "questlog:entity_kill",
+                           "entity":  "minecraft:zombie",
+                           "required_amount":  15,
+                           "name":  "Defeat 15 Zombies"
+                       }
+                   ],
+    "rewards":  [
+                    {
+                        "type":  "questlog:choice",
+                        "pick_count":  1,
+                        "choices":  [
+                                        {
+                                            "type":  "questlog:item",
+                                            "item":  "simplyswords:bramblethorn",
+                                            "count":  1
+                                        },
+                                        {
+                                            "type":  "questlog:item",
+                                            "item":  "simplyswords:whisperwind",
+                                            "count":  1
+                                        },
+                                        {
+                                            "type":  "questlog:item",
+                                            "item":  "simplyswords:toxic_longsword",
+                                            "count":  1
+                                        }
+                                    ]
+                    },
+                    {
+                        "type":  "questlog:item",
+                        "item":  "simplyswords:runic_tablet",
+                        "count":  1
+                    },
+                    {
+                        "type":  "questlog:experience",
+                        "experience":  675
+                    }
+                ],
+    "repeatable":  false,
+    "toast_on_unlock":  false,
+    "toast_on_complete":  true
+}

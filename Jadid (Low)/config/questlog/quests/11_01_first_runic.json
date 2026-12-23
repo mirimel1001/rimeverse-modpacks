@@ -1,0 +1,49 @@
+{
+    "chapter":  "questlog:arsenal",
+    "sort_order":  1,
+    "order":  1,
+    "left_panel_width":  235,
+    "right_panel_width":  240,
+    "panel_height":  175,
+    "title":  "Inscribed in Stone",
+    "description":  "Craft a Runic Forge to awaken legendary blades. Place any Unique weapon in the center slot, fill the 8 bottom slots with Runic Tablets to raise its Awakening Level (unsealing powers at Lv. 4, and evolving Dormant Relics into Sunfire by day or Harbinger by night at Lv. 8), and socket Runefused or Netherfused Gems in the side slot for bonus abilities.",
+    "icon":  {
+                 "item":  "simplyswords:runic_forge"
+             },
+    "prerequisites":  [
+
+                      ],
+    "objectives":  [
+                       {
+                           "type":  "questlog:item_obtain",
+                           "item":  "simplyswords:runic_forge",
+                           "required_amount":  1,
+                           "name":  "Craft a Runic Forge"
+                       },
+                       {
+                           "type":  "questlog:item_obtain",
+                           "item":  "minecraft:lapis_lazuli",
+                           "required_amount":  16,
+                           "name":  "Obtain 16 Lapis Lazuli"
+                       }
+                   ],
+    "rewards":  [
+                    {
+                        "type":  "questlog:item",
+                        "item":  "simplyswords:runic_tablet",
+                        "count":  4
+                    },
+                    {
+                        "type":  "questlog:item",
+                        "item":  "simplyswords:runefused_gem",
+                        "count":  1
+                    },
+                    {
+                        "type":  "questlog:experience",
+                        "experience":  600
+                    }
+                ],
+    "repeatable":  false,
+    "toast_on_unlock":  false,
+    "toast_on_complete":  true
+}

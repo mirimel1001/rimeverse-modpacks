@@ -1,0 +1,43 @@
+{
+    "chapter":  "questlog:travel",
+    "sort_order":  4,
+    "order":  4,
+    "left_panel_width":  235,
+    "right_panel_width":  240,
+    "panel_height":  175,
+    "title":  "Vault of the Road",
+    "description":  "Craft a Diamond Tier Upgrade so your pack holds the wealth of an entire expedition.",
+    "icon":  {
+                 "item":  "travelersbackpack:diamond_tier_upgrade"
+             },
+    "prerequisites":  [
+
+                      ],
+    "objectives":  [
+                       {
+                           "type":  "questlog:quest_complete",
+                           "quest":  "questlog:03_03_gold_bag",
+                           "name":  "§cPrerequisite: §rGilded Satchel §7(IV. Roads \u0026 Skies)"
+                       },
+                       {
+                           "type":  "questlog:item_obtain",
+                           "item":  "travelersbackpack:diamond_tier_upgrade",
+                           "required_amount":  1,
+                           "name":  "Craft a Diamond Tier Upgrade"
+                       }
+                   ],
+    "rewards":  [
+                    {
+                        "type":  "questlog:item",
+                        "item":  "travelersbackpack:feeding_upgrade",
+                        "count":  1
+                    },
+                    {
+                        "type":  "questlog:experience",
+                        "experience":  975
+                    }
+                ],
+    "repeatable":  false,
+    "toast_on_unlock":  false,
+    "toast_on_complete":  true
+}

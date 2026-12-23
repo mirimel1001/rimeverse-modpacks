@@ -1,0 +1,15 @@
+{
+  "horrorIntensity": 1.0,
+  "entityAggression": "BALANCED",
+  "stalkingCooldownSeconds": 300,
+  "ambientEventIntervalTicks": 1200,
+  "ambientEventChance": 0.4,
+  "realityDistortionChance": 0.04,
+  "enableDynamicFog": true,
+  "enablePulsingVignette": true,
+  "enableHeartbeatAudio": true,
+  "masterHorrorVolume": 1.0,
+  "multiplayerIsolationPenalty": true,
+  "isolationTensionMultiplier": 1.6,
+  "dimensionBlacklist": []
+}

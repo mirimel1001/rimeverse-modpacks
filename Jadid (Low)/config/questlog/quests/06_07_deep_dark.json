@@ -1,0 +1,38 @@
+{
+    "chapter":  "questlog:ruins",
+    "sort_order":  7,
+    "order":  7,
+    "left_panel_width":  235,
+    "right_panel_width":  240,
+    "panel_height":  175,
+    "title":  "Echoes Below",
+    "description":  "Tread softly through the Deep Dark\u0027s Ancient City and recover 4 Echo Shards without waking its keeper.",
+    "icon":  {
+                 "item":  "minecraft:echo_shard"
+             },
+    "prerequisites":  [
+
+                      ],
+    "objectives":  [
+                       {
+                           "type":  "questlog:item_obtain",
+                           "item":  "minecraft:echo_shard",
+                           "required_amount":  4,
+                           "name":  "Obtain 4 Echo Shards"
+                       }
+                   ],
+    "rewards":  [
+                    {
+                        "type":  "questlog:item",
+                        "item":  "minecraft:recovery_compass",
+                        "count":  1
+                    },
+                    {
+                        "type":  "questlog:experience",
+                        "experience":  1500
+                    }
+                ],
+    "repeatable":  false,
+    "toast_on_unlock":  false,
+    "toast_on_complete":  true
+}

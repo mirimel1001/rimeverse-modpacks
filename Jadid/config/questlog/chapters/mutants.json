@@ -1,0 +1,10 @@
+{
+    "default_chapter":  false,
+    "name":  "X. The Darkened Wilds",
+    "icon":  {
+                 "item":  "mutantmonsters:hulk_hammer"
+             },
+    "hidden":  false,
+    "order":  10,
+    "sort_order":  10
+}

@@ -1,0 +1,10 @@
+{
+    "default_chapter":  false,
+    "name":  "VI. Trials of Steel",
+    "icon":  {
+                 "item":  "simplyswords:diamond_katana"
+             },
+    "hidden":  false,
+    "order":  6,
+    "sort_order":  6
+}

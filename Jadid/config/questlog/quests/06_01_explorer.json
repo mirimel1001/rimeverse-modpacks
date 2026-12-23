@@ -1,0 +1,49 @@
+{
+    "chapter":  "questlog:ruins",
+    "sort_order":  1,
+    "order":  1,
+    "left_panel_width":  235,
+    "right_panel_width":  240,
+    "panel_height":  175,
+    "title":  "Eyes on the Horizon",
+    "description":  "Craft a Compass and a Spyglass. Beyond your camp lie towering peaks, ruined cities, and glass domes of a lost age.",
+    "icon":  {
+                 "item":  "minecraft:spyglass"
+             },
+    "prerequisites":  [
+
+                      ],
+    "objectives":  [
+                       {
+                           "type":  "questlog:item_obtain",
+                           "item":  "minecraft:compass",
+                           "required_amount":  1,
+                           "name":  "Craft a Compass"
+                       },
+                       {
+                           "type":  "questlog:item_obtain",
+                           "item":  "minecraft:spyglass",
+                           "required_amount":  1,
+                           "name":  "Craft a Spyglass"
+                       }
+                   ],
+    "rewards":  [
+                    {
+                        "type":  "questlog:item",
+                        "item":  "minecraft:map",
+                        "count":  4
+                    },
+                    {
+                        "type":  "questlog:item",
+                        "item":  "waystones:warp_scroll",
+                        "count":  2
+                    },
+                    {
+                        "type":  "questlog:experience",
+                        "experience":  300
+                    }
+                ],
+    "repeatable":  false,
+    "toast_on_unlock":  false,
+    "toast_on_complete":  true
+}

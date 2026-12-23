@@ -1,0 +1,38 @@
+{
+    "chapter":  "questlog:combat",
+    "sort_order":  5,
+    "order":  5,
+    "left_panel_width":  235,
+    "right_panel_width":  240,
+    "panel_height":  175,
+    "title":  "Venom in the Mire",
+    "description":  "Cut down 10 Bogged archers lurking within Trial Chambers and dark swamps.",
+    "icon":  {
+                 "item":  "minecraft:tipped_arrow"
+             },
+    "prerequisites":  [
+
+                      ],
+    "objectives":  [
+                       {
+                           "type":  "questlog:entity_kill",
+                           "entity":  "minecraft:bogged",
+                           "required_amount":  10,
+                           "name":  "Defeat 10 Bogged"
+                       }
+                   ],
+    "rewards":  [
+                    {
+                        "type":  "questlog:item",
+                        "item":  "minecraft:golden_apple",
+                        "count":  4
+                    },
+                    {
+                        "type":  "questlog:experience",
+                        "experience":  825
+                    }
+                ],
+    "repeatable":  false,
+    "toast_on_unlock":  false,
+    "toast_on_complete":  true
+}

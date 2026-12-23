@@ -1,0 +1,54 @@
+{
+    "chapter":  "questlog:forge",
+    "sort_order":  10,
+    "order":  10,
+    "left_panel_width":  235,
+    "right_panel_width":  240,
+    "panel_height":  175,
+    "title":  "Hellfire Crucible",
+    "description":  "Craft a Polished Blackstone Forge Controller and draw 6 Stormyx Ingots from the Nether\u0027s heart.",
+    "icon":  {
+                 "item":  "alloy_forgery:polished_blackstone_forge_controller"
+             },
+    "prerequisites":  [
+
+                      ],
+    "objectives":  [
+                       {
+                           "type":  "questlog:quest_complete",
+                           "quest":  "questlog:04_09_netherite",
+                           "name":  "§cPrerequisite: §rRemnants of Fire §7(V. The Deep Forge)"
+                       },
+                       {
+                           "type":  "questlog:item_obtain",
+                           "item":  "alloy_forgery:polished_blackstone_forge_controller",
+                           "required_amount":  1,
+                           "name":  "Craft a Polished Blackstone Forge Controller"
+                       },
+                       {
+                           "type":  "questlog:item_obtain",
+                           "item":  "mythicmetals:stormyx_ingot",
+                           "required_amount":  6,
+                           "name":  "Obtain 6 Stormyx Ingots"
+                       }
+                   ],
+    "rewards":  [
+                    {
+                        "type":  "questlog:item",
+                        "item":  "mythicmetals:palladium_ingot",
+                        "count":  4
+                    },
+                    {
+                        "type":  "questlog:item",
+                        "item":  "simplyswords:netherfused_gem",
+                        "count":  1
+                    },
+                    {
+                        "type":  "questlog:experience",
+                        "experience":  1650
+                    }
+                ],
+    "repeatable":  false,
+    "toast_on_unlock":  false,
+    "toast_on_complete":  true
+}

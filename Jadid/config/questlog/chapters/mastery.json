@@ -1,0 +1,10 @@
+{
+    "default_chapter":  false,
+    "name":  "II. Path of Mastery",
+    "icon":  {
+                 "item":  "minecraft:experience_bottle"
+             },
+    "hidden":  false,
+    "order":  2,
+    "sort_order":  2
+}

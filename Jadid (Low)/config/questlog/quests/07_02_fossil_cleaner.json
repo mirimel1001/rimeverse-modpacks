@@ -1,0 +1,43 @@
+{
+    "chapter":  "questlog:dinos",
+    "sort_order":  2,
+    "order":  2,
+    "left_panel_width":  235,
+    "right_panel_width":  240,
+    "panel_height":  175,
+    "title":  "Brushing Away the Dust",
+    "description":  "Construct a Fossil Cleaner to wash ancient bones freed from deep stone.",
+    "icon":  {
+                 "item":  "jurassicrevived:fossil_cleaner"
+             },
+    "prerequisites":  [
+
+                      ],
+    "objectives":  [
+                       {
+                           "type":  "questlog:quest_complete",
+                           "quest":  "questlog:07_01_amber",
+                           "name":  "§cPrerequisite: §rFrozen in Time §7(VIII. Echoes of Amber)"
+                       },
+                       {
+                           "type":  "questlog:item_obtain",
+                           "item":  "jurassicrevived:fossil_cleaner",
+                           "required_amount":  1,
+                           "name":  "Craft a Fossil Cleaner"
+                       }
+                   ],
+    "rewards":  [
+                    {
+                        "type":  "questlog:item",
+                        "item":  "minecraft:iron_block",
+                        "count":  4
+                    },
+                    {
+                        "type":  "questlog:experience",
+                        "experience":  600
+                    }
+                ],
+    "repeatable":  false,
+    "toast_on_unlock":  false,
+    "toast_on_complete":  true
+}

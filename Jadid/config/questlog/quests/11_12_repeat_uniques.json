@@ -1,0 +1,101 @@
+{
+    "chapter":  "questlog:arsenal",
+    "sort_order":  12,
+    "order":  12,
+    "left_panel_width":  235,
+    "right_panel_width":  240,
+    "panel_height":  175,
+    "title":  "Trial of the Vaulted Blades",
+    "description":  "[Repeatable] Hunt the twisted abominations roaming the Overworld nights - defeat a Mutant Zombie, a Mutant Skeleton, and a Mutant Creeper - and claim any legendary blade of your choosing from the vault.",
+    "icon":  {
+                 "item":  "simplyswords:contained_remnant"
+             },
+    "prerequisites":  [
+
+                      ],
+    "objectives":  [
+                       {
+                           "type":  "questlog:entity_kill",
+                           "entity":  "mutantmonsters:mutant_zombie",
+                           "required_amount":  1,
+                           "name":  "Defeat 1 Mutant Zombie"
+                       },
+                       {
+                           "type":  "questlog:entity_kill",
+                           "entity":  "mutantmonsters:mutant_skeleton",
+                           "required_amount":  1,
+                           "name":  "Defeat 1 Mutant Skeleton"
+                       },
+                       {
+                           "type":  "questlog:entity_kill",
+                           "entity":  "mutantmonsters:mutant_creeper",
+                           "required_amount":  1,
+                           "name":  "Defeat 1 Mutant Creeper"
+                       }
+                   ],
+    "rewards":  [
+                    {
+                        "type":  "questlog:choice",
+                        "pick_count":  1,
+                        "choices":  [
+                                        {
+                                            "type":  "questlog:item",
+                                            "item":  "simplyswords:icewhisper",
+                                            "count":  1
+                                        },
+                                        {
+                                            "type":  "questlog:item",
+                                            "item":  "simplyswords:brimstone_claymore",
+                                            "count":  1
+                                        },
+                                        {
+                                            "type":  "questlog:item",
+                                            "item":  "simplyswords:stormbringer",
+                                            "count":  1
+                                        },
+                                        {
+                                            "type":  "questlog:item",
+                                            "item":  "simplyswords:soulrender",
+                                            "count":  1
+                                        },
+                                        {
+                                            "type":  "questlog:item",
+                                            "item":  "simplyswords:shadowsting",
+                                            "count":  1
+                                        },
+                                        {
+                                            "type":  "questlog:item",
+                                            "item":  "simplyswords:mjolnir",
+                                            "count":  1
+                                        },
+                                        {
+                                            "type":  "questlog:item",
+                                            "item":  "simplyswords:emberblade",
+                                            "count":  1
+                                        },
+                                        {
+                                            "type":  "questlog:item",
+                                            "item":  "simplyswords:whisperwind",
+                                            "count":  1
+                                        },
+                                        {
+                                            "type":  "questlog:item",
+                                            "item":  "simplyswords:stars_edge",
+                                            "count":  1
+                                        },
+                                        {
+                                            "type":  "questlog:item",
+                                            "item":  "simplyswords:contained_remnant",
+                                            "count":  1
+                                        }
+                                    ]
+                    },
+                    {
+                        "type":  "questlog:experience",
+                        "experience":  1500
+                    }
+                ],
+    "repeatable":  true,
+    "toast_on_unlock":  false,
+    "toast_on_complete":  true
+}

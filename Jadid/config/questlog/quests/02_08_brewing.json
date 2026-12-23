@@ -1,0 +1,49 @@
+{
+    "chapter":  "questlog:homestead",
+    "sort_order":  8,
+    "order":  8,
+    "left_panel_width":  235,
+    "right_panel_width":  240,
+    "panel_height":  175,
+    "title":  "Elixirs of Survival",
+    "description":  "Build a Brewing Stand and fuel it with 8 Blaze Powder to distill potions of vigor and flame-warding.",
+    "icon":  {
+                 "item":  "minecraft:brewing_stand"
+             },
+    "prerequisites":  [
+
+                      ],
+    "objectives":  [
+                       {
+                           "type":  "questlog:item_obtain",
+                           "item":  "minecraft:brewing_stand",
+                           "required_amount":  1,
+                           "name":  "Craft a Brewing Stand"
+                       },
+                       {
+                           "type":  "questlog:item_obtain",
+                           "item":  "minecraft:blaze_powder",
+                           "required_amount":  8,
+                           "name":  "Obtain 8 Blaze Powder"
+                       }
+                   ],
+    "rewards":  [
+                    {
+                        "type":  "questlog:item",
+                        "item":  "minecraft:nether_wart",
+                        "count":  16
+                    },
+                    {
+                        "type":  "questlog:item",
+                        "item":  "minecraft:glistering_melon_slice",
+                        "count":  8
+                    },
+                    {
+                        "type":  "questlog:experience",
+                        "experience":  750
+                    }
+                ],
+    "repeatable":  false,
+    "toast_on_unlock":  false,
+    "toast_on_complete":  true
+}

@@ -1,0 +1,10 @@
+{
+    "default_chapter":  false,
+    "name":  "XII. Awakened Arsenal",
+    "icon":  {
+                 "item":  "simplyswords:icewhisper"
+             },
+    "hidden":  false,
+    "order":  12,
+    "sort_order":  12
+}

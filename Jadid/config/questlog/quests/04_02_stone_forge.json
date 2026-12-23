@@ -1,0 +1,43 @@
+{
+    "chapter":  "questlog:forge",
+    "sort_order":  2,
+    "order":  2,
+    "left_panel_width":  235,
+    "right_panel_width":  240,
+    "panel_height":  175,
+    "title":  "Kindle the Forge",
+    "description":  "Ordinary furnaces cannot fuse the realm\u0027s truest metals. Craft a Stone Bricks Forge Controller and raise a multi-block Forge.",
+    "icon":  {
+                 "item":  "alloy_forgery:stone_bricks_forge_controller"
+             },
+    "prerequisites":  [
+
+                      ],
+    "objectives":  [
+                       {
+                           "type":  "questlog:item_obtain",
+                           "item":  "alloy_forgery:stone_bricks_forge_controller",
+                           "required_amount":  1,
+                           "name":  "Craft a Stone Bricks Forge Controller"
+                       }
+                   ],
+    "rewards":  [
+                    {
+                        "type":  "questlog:item",
+                        "item":  "minecraft:coal_block",
+                        "count":  8
+                    },
+                    {
+                        "type":  "questlog:item",
+                        "item":  "mythicmetals:tin_ingot",
+                        "count":  8
+                    },
+                    {
+                        "type":  "questlog:experience",
+                        "experience":  480
+                    }
+                ],
+    "repeatable":  false,
+    "toast_on_unlock":  false,
+    "toast_on_complete":  true
+}

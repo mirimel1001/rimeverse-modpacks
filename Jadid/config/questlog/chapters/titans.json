@@ -1,0 +1,10 @@
+{
+    "default_chapter":  false,
+    "name":  "XI. The Four Titans",
+    "icon":  {
+                 "item":  "bosses_of_mass_destruction:blazing_eye"
+             },
+    "hidden":  false,
+    "order":  11,
+    "sort_order":  11
+}

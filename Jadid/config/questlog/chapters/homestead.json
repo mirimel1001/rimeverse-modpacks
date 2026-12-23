@@ -1,0 +1,10 @@
+{
+    "default_chapter":  false,
+    "name":  "III. Hearth \u0026 Craft",
+    "icon":  {
+                 "item":  "farmersdelight:cooking_pot"
+             },
+    "hidden":  false,
+    "order":  3,
+    "sort_order":  3
+}

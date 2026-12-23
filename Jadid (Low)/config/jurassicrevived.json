@@ -1,0 +1,10 @@
+{
+  "requirePower": false,
+  "naturallySpawning": true,
+  "hungerConsumption": false,
+  "waterConsumption": false,
+  "naturalBreeding": false,
+  "fePerSecond": 1000,
+  "itemsPerSecond": 100,
+  "milliBucketsPerSecond": 1000
+}

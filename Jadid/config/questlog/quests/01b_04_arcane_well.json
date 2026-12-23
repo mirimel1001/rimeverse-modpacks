@@ -1,0 +1,49 @@
+{
+    "chapter":  "questlog:mastery",
+    "sort_order":  4,
+    "order":  4,
+    "left_panel_width":  235,
+    "right_panel_width":  240,
+    "panel_height":  175,
+    "title":  "The Arcane Well",
+    "description":  "Leveling Magic expands your Mana Pool from 200 up to 2,000 and boosts Mana Regen from 5 to 100/sec. High Mana fuels Tay al-Ard (weapon blink teleport) and Sakinah (boots enchant that reserves 500 Max Mana at Magic Lv. 4+ to negate all fall damage).",
+    "icon":  {
+                 "item":  "minecraft:amethyst_shard"
+             },
+    "prerequisites":  [
+
+                      ],
+    "objectives":  [
+                       {
+                           "type":  "questlog:item_obtain",
+                           "item":  "minecraft:lapis_lazuli",
+                           "required_amount":  8,
+                           "name":  "Obtain 8 Lapis Lazuli"
+                       },
+                       {
+                           "type":  "questlog:item_obtain",
+                           "item":  "minecraft:ender_pearl",
+                           "required_amount":  2,
+                           "name":  "Obtain 2 Ender Pearls"
+                       }
+                   ],
+    "rewards":  [
+                    {
+                        "type":  "questlog:item",
+                        "item":  "minecraft:experience_bottle",
+                        "count":  32
+                    },
+                    {
+                        "type":  "questlog:item",
+                        "item":  "minecraft:book",
+                        "count":  4
+                    },
+                    {
+                        "type":  "questlog:experience",
+                        "experience":  1050
+                    }
+                ],
+    "repeatable":  false,
+    "toast_on_unlock":  false,
+    "toast_on_complete":  true
+}

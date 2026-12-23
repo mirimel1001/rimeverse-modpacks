@@ -1,0 +1,10 @@
+{
+    "default_chapter":  false,
+    "name":  "V. The Deep Forge",
+    "icon":  {
+                 "item":  "alloy_forgery:stone_bricks_forge_controller"
+             },
+    "hidden":  false,
+    "order":  5,
+    "sort_order":  5
+}

@@ -1,0 +1,61 @@
+{
+    "chapter":  "questlog:titans",
+    "sort_order":  6,
+    "order":  6,
+    "left_panel_width":  235,
+    "right_panel_width":  240,
+    "panel_height":  175,
+    "title":  "Relics of the Four",
+    "description":  "Hold all four Titan trophies together: Void Lily, Ancient Anima, Blazing Eye, and Obsidian Heart.",
+    "icon":  {
+                 "item":  "bosses_of_mass_destruction:brimstone_nectar"
+             },
+    "prerequisites":  [
+
+                      ],
+    "objectives":  [
+                       {
+                           "type":  "questlog:quest_complete",
+                           "quest":  "questlog:10_05_obsidilith",
+                           "name":  "§cPrerequisite: §rFourth Titan: The Obsidilith §7(XI. The Four Titans)"
+                       },
+                       {
+                           "type":  "questlog:item_obtain",
+                           "item":  "bosses_of_mass_destruction:void_lily",
+                           "required_amount":  1,
+                           "name":  "Hold Void Lily"
+                       },
+                       {
+                           "type":  "questlog:item_obtain",
+                           "item":  "bosses_of_mass_destruction:ancient_anima",
+                           "required_amount":  1,
+                           "name":  "Hold Ancient Anima"
+                       },
+                       {
+                           "type":  "questlog:item_obtain",
+                           "item":  "bosses_of_mass_destruction:blazing_eye",
+                           "required_amount":  1,
+                           "name":  "Hold Blazing Eye"
+                       },
+                       {
+                           "type":  "questlog:item_obtain",
+                           "item":  "bosses_of_mass_destruction:obsidian_heart",
+                           "required_amount":  1,
+                           "name":  "Hold Obsidian Heart"
+                       }
+                   ],
+    "rewards":  [
+                    {
+                        "type":  "questlog:item",
+                        "item":  "bosses_of_mass_destruction:brimstone_nectar",
+                        "count":  2
+                    },
+                    {
+                        "type":  "questlog:experience",
+                        "experience":  4500
+                    }
+                ],
+    "repeatable":  false,
+    "toast_on_unlock":  false,
+    "toast_on_complete":  true
+}

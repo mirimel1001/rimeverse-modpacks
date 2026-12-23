@@ -1,0 +1,53 @@
+{
+    "chapter":  "questlog:ruins",
+    "sort_order":  8,
+    "order":  8,
+    "left_panel_width":  235,
+    "right_panel_width":  240,
+    "panel_height":  175,
+    "title":  "Silence the Keeper",
+    "description":  "Stand your ground in the pitch black and bring down the blind terror of the Ancient City: the Warden.",
+    "icon":  {
+                 "item":  "minecraft:sculk_catalyst"
+             },
+    "prerequisites":  [
+
+                      ],
+    "objectives":  [
+                       {
+                           "type":  "questlog:quest_complete",
+                           "quest":  "questlog:06_07_deep_dark",
+                           "name":  "§cPrerequisite: §rEchoes Below §7(VII. Forgotten Realms)"
+                       },
+                       {
+                           "type":  "questlog:entity_kill",
+                           "entity":  "minecraft:warden",
+                           "required_amount":  1,
+                           "name":  "Defeat the Warden"
+                       }
+                   ],
+    "rewards":  [
+                    {
+                        "type":  "questlog:item",
+                        "item":  "mythicmetals:adamantite_ingot",
+                        "count":  8
+                    },
+                    {
+                        "type":  "questlog:item",
+                        "item":  "simplyswords:empowered_remnant",
+                        "count":  1
+                    },
+                    {
+                        "type":  "questlog:item",
+                        "item":  "minecraft:enchanted_golden_apple",
+                        "count":  1
+                    },
+                    {
+                        "type":  "questlog:experience",
+                        "experience":  2700
+                    }
+                ],
+    "repeatable":  false,
+    "toast_on_unlock":  false,
+    "toast_on_complete":  true
+}

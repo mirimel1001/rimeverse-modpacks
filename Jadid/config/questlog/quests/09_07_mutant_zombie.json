@@ -1,0 +1,43 @@
+{
+    "chapter":  "questlog:mutants",
+    "sort_order":  7,
+    "order":  7,
+    "left_panel_width":  235,
+    "right_panel_width":  240,
+    "panel_height":  175,
+    "title":  "Hulking Abomination",
+    "description":  "Bring down a Mutant Zombie. Burn its fallen frame before it rises a second time.",
+    "icon":  {
+                 "item":  "mutantmonsters:hulk_hammer"
+             },
+    "prerequisites":  [
+
+                      ],
+    "objectives":  [
+                       {
+                           "type":  "questlog:entity_kill",
+                           "entity":  "mutantmonsters:mutant_zombie",
+                           "required_amount":  1,
+                           "name":  "Defeat a Mutant Zombie"
+                       }
+                   ],
+    "rewards":  [
+                    {
+                        "type":  "questlog:item",
+                        "item":  "mutantmonsters:hulk_hammer",
+                        "count":  1
+                    },
+                    {
+                        "type":  "questlog:item",
+                        "item":  "simplyswords:runic_tablet",
+                        "count":  1
+                    },
+                    {
+                        "type":  "questlog:experience",
+                        "experience":  1350
+                    }
+                ],
+    "repeatable":  false,
+    "toast_on_unlock":  false,
+    "toast_on_complete":  true
+}
