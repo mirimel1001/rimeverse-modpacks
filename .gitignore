@@ -7,9 +7,13 @@
 # Ignore everything by default
 *
 
-# Always track this .gitignore and README.md
+# Always track this .gitignore, README.md, index.json, and the standalone Rimeverse Manager EXE
 !.gitignore
 !README.md
+!index.json
+!Rimeverse Minecraft Modpacks/
+Rimeverse Minecraft Modpacks/*
+!Rimeverse Minecraft Modpacks/Rimeverse Minecraft Modpacks.exe
 
 # ------------------------------------------------------------------------------
 # PACK 1: Jadid (High-End)

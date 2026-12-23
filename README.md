@@ -1,6 +1,10 @@
 # Rimeverse Minecraft Modpacks
 
-Official repository for **Rimeverse Minecraft Modpacks** — designed for effortless 1-click syncing across **Modrinth App** and **Legacy Launcher (`llaun.ch`)** using the **Rimeverse Minecraft Modpacks** desktop manager.
+Official repository for **Rimeverse Minecraft Modpacks** — designed for effortless 1-click syncing across **Modrinth App**, **Legacy Launcher (`llaun.ch`)**, or any other Minecraft launcher.
+
+[![Download Rimeverse Minecraft Modpacks](https://img.shields.io/badge/⬇_Download-Rimeverse_Minecraft_Modpacks.exe-2ea44f?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/mirimel1001/rimeverse-modpacks/raw/main/Rimeverse%20Minecraft%20Modpacks/Rimeverse%20Minecraft%20Modpacks.exe)
+
+> **One-click download above** — single standalone `.exe` (~215 KB), no installation or sign-in required.
 
 ---
 
