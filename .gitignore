@@ -47,7 +47,12 @@ Jadid (Low)/*
 !Jadid (Low)/options.txt
 !Jadid (Low)/options.amecs.key_modifiers.txt
 
-# Never commit transient/cache files inside config/
+# Never commit transient/cache/local-rendering files inside config/
 **/username-cache.json
 **/*.bak
 **/*.tmp
+**/config/iris.properties
+**/config/fabric/indigo-renderer.properties
+**/config/ferritecore.mixin.properties
+**/config/leawind_third_person.json
+**/config/inventoryprofilesnext/*/*
