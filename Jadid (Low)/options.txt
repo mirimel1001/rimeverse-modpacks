@@ -568,3 +568,5 @@ key_key.skyblocker.slottext:key.keyboard.left.alt
 key_key.pingwheel.ping_location:key.keyboard.r
 key_key.the_bumblezone.beehemoth_down:key.keyboard.caps.lock
 key_key.tconstruct.leggings_interact:key.keyboard.i
+key_key.rimeblock.toggle_hud:key.keyboard.o
+key_key.rimeblock.open_search:key.keyboard.k

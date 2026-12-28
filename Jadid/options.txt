@@ -568,3 +568,5 @@ key_key.ae2.wireless_terminal:key.keyboard.unknown
 key_key.industrialforegoing.backpack.desc:key.keyboard.unknown
 key_key.crust.buttons.custom8:key.keyboard.unknown
 key_key.gammautils.increaseNightVision:key.keyboard.unknown
+key_key.rimeblock.toggle_hud:key.keyboard.o
+key_key.rimeblock.open_search:key.keyboard.k
