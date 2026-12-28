@@ -571,3 +571,4 @@ key_key.gammautils.increaseNightVision:key.keyboard.unknown
 key_key.rimeblock.toggle_hud:key.keyboard.j
 key_key.rimeblock.open_search:key.keyboard.k
 key_key.rimeblock.ask_ai_item:key.keyboard.unknown
+key_key.polycompose.toggle_profiler:key.keyboard.unknown
