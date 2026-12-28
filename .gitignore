@@ -15,6 +15,7 @@
 docs/*
 !docs/*.png
 !docs/*.md
+!docs/*.json
 !Rimeverse Minecraft Modpacks/
 Rimeverse Minecraft Modpacks/*
 !Rimeverse Minecraft Modpacks/Rimeverse Minecraft Modpacks.exe

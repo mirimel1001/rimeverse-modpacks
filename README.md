@@ -61,6 +61,12 @@ Official repository for **Rimeverse Minecraft Modpacks** — 1-click syncing for
 
 ## Disclaimer & Third-Party Credits
 
+<p>
+  <a href="docs/MODS_CREDITS.md">
+    <img src="docs/btn-mods-credits.png" alt="View Full Mod List and Author Credits" width="440" />
+  </a>
+</p>
+
 **Rimeverse does NOT own, claim authorship of, or hold copyright over the third-party Minecraft mods, libraries, or resource packs included in these modpacks.**
 
 - All third-party mods, libraries, and resource packs belong strictly to their respective authors and are distributed solely for private friend-group / community multiplayer convenience under their respective licenses (MIT, LGPL, Apache, GPL, CC, etc.).
