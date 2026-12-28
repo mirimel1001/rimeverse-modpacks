@@ -1,29 +1,50 @@
 # Rimeverse Minecraft Modpacks
 
-Official repository for **Rimeverse Minecraft Modpacks** — 1-click syncing for **Legacy Launcher (`llaun.ch`)** and **Modrinth App**.
+Official repository for **Rimeverse Minecraft Modpacks** — 1-click syncing for **Legacy Launcher** and **Modrinth App**.
 
-[![Download Rimeverse Minecraft Modpacks](https://img.shields.io/badge/⬇_Download-Rimeverse_Minecraft_Modpacks.exe-2ea44f?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/mirimel1001/rimeverse-modpacks/raw/main/Rimeverse%20Minecraft%20Modpacks/Rimeverse%20Minecraft%20Modpacks.exe)
-
-> Single standalone `.exe` (~250 KB) with built-in auto-updater. No installation or sign-in required.
+<p align="center">
+  <a href="https://github.com/mirimel1001/rimeverse-modpacks/raw/main/Rimeverse%20Minecraft%20Modpacks/Rimeverse%20Minecraft%20Modpacks.exe">
+    <img src="docs/btn-download-rimeverse.png" alt="Download Rimeverse Minecraft Modpacks.exe" width="520" />
+  </a>
+</p>
 
 ---
 
-## 1. Download a Launcher & Open Its Visual Setup Guide
+## Step 1 — Pick ONE Launcher & Follow Its Installation Guide
 
-**Legacy Launcher (`llaun.ch`)** — *Offline / Non-Premium Friendly*
+![Choose Legacy Launcher or Modrinth App](docs/launcher-comparison.png)
 
-[![Download Legacy Launcher](https://img.shields.io/badge/⬇_Download-Legacy_Launcher-e67e22?style=for-the-badge&logo=windows&logoColor=white)](https://dl.llaun.ch/legacy/installer) [![Legacy Launcher Visual Guide](https://img.shields.io/badge/📖_Visual_Setup_Guide-Legacy_Launcher-f1c40f?style=for-the-badge)](docs/legacy-launcher-guide.md) [![Visit Website](https://img.shields.io/badge/🌐_Website-llaun.ch-2c3e50?style=for-the-badge)](https://llaun.ch)
-
-**Modrinth App** — *Official Microsoft Account*
-
-[![Download Modrinth App](https://img.shields.io/badge/⬇_Download-Modrinth_App-1bd96a?style=for-the-badge&logo=modrinth&logoColor=white)](https://launcher-files.modrinth.com/versions/0.25.1/windows/Modrinth%20App_0.25.1_x64-setup.exe) [![Modrinth App Visual Guide](https://img.shields.io/badge/📖_Visual_Setup_Guide-Modrinth_App-f1c40f?style=for-the-badge)](docs/modrinth-guide.md) [![Visit Website](https://img.shields.io/badge/🌐_Website-modrinth.com-2c3e50?style=for-the-badge)](https://modrinth.com/)
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <h3>Option A: Legacy Launcher</h3>
+      <a href="https://dl.llaun.ch/legacy/installer">
+        <img src="docs/btn-download-legacy.png" alt="1. Download Legacy Launcher" width="390" />
+      </a>
+      <br /><br />
+      <a href="docs/legacy-launcher-guide.md">
+        <img src="docs/btn-guide-legacy.png" alt="2. Follow Legacy Launcher Installation Guide" width="390" />
+      </a>
+    </td>
+    <td align="center" width="50%">
+      <h3>Option B: Modrinth App</h3>
+      <a href="https://launcher-files.modrinth.com/versions/0.25.1/windows/Modrinth%20App_0.25.1_x64-setup.exe">
+        <img src="docs/btn-download-modrinth.png" alt="1. Download Modrinth App" width="390" />
+      </a>
+      <br /><br />
+      <a href="docs/modrinth-guide.md">
+        <img src="docs/btn-guide-modrinth.png" alt="2. Follow Modrinth App Installation Guide" width="390" />
+      </a>
+    </td>
+  </tr>
+</table>
 
 > [!IMPORTANT]
 > **Avoid `C:\` as your game/profile folder!** Use **`D:\`** or **`E:\`** (e.g. `D:\Minecraft\`) so `Rimeverse Minecraft Modpacks.exe` can write mods & configs without needing Administrator permission.
 
 ---
 
-## 2. Sync & Play with `Rimeverse Minecraft Modpacks.exe`
+## Step 2 — Sync & Play with `Rimeverse Minecraft Modpacks.exe`
 
 ![Rimeverse Minecraft Modpacks App Setup Guide](docs/rimeverse-app-setup-guide.png)
 
