@@ -373,7 +373,7 @@ key_key.ad_astra.toggle_suit_flight:key.keyboard.v
 key_key.craftingtweaks.compress_all:key.keyboard.k:SHIFT
 key_key.sbo-kotlin.rare_mob_warp:key.keyboard.unknown
 key_key.sophisticatedbackpacks.toggle_upgrade_2:key.keyboard.x:ALT
-key_key.debug.reloadLanguages:key.keyboard.j
+key_key.debug.reloadLanguages:key.keyboard.unknown
 key_key.cgm.attachments:key.keyboard.z
 key_key.gammautils.maxGamma:key.keyboard.unknown
 key_key.tagtooltips.show_tag_tooltip:key.keyboard.semicolon
@@ -568,5 +568,6 @@ key_key.ae2.wireless_terminal:key.keyboard.unknown
 key_key.industrialforegoing.backpack.desc:key.keyboard.unknown
 key_key.crust.buttons.custom8:key.keyboard.unknown
 key_key.gammautils.increaseNightVision:key.keyboard.unknown
-key_key.rimeblock.toggle_hud:key.keyboard.o
+key_key.rimeblock.toggle_hud:key.keyboard.j
 key_key.rimeblock.open_search:key.keyboard.k
+key_key.rimeblock.ask_ai_item:key.keyboard.unknown
