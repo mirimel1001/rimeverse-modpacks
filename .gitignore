@@ -11,6 +11,9 @@
 !.gitignore
 !README.md
 !index.json
+!docs/
+docs/*
+!docs/*.png
 !Rimeverse Minecraft Modpacks/
 Rimeverse Minecraft Modpacks/*
 !Rimeverse Minecraft Modpacks/Rimeverse Minecraft Modpacks.exe
