@@ -61,5 +61,8 @@ Jadid (Low)/*
 **/config/fabric/indigo-renderer.properties
 **/config/ferritecore.mixin.properties
 **/config/leawind_third_person.json
-**/config/inventoryprofilesnext/*/*
+**/config/inventoryprofilesnext/
+**/config/libipn/
 **/config/voicechat/
+**/config/xaero/
+**/config/xaero*.txt
