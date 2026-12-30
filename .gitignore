@@ -54,6 +54,7 @@ Jadid (Low)/*
 
 # Never commit transient/cache/local-rendering files inside config/
 **/username-cache.json
+**/usernamecache.json
 **/*.bak
 **/*.tmp
 **/config/iris.properties
@@ -61,3 +62,4 @@ Jadid (Low)/*
 **/config/ferritecore.mixin.properties
 **/config/leawind_third_person.json
 **/config/inventoryprofilesnext/*/*
+**/config/voicechat/
