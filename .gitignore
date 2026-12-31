@@ -66,3 +66,8 @@ Jadid (Low)/*
 **/config/voicechat/
 **/config/xaero/
 **/config/xaero*.txt
+**/config/jadid-client.properties
+**/config/jadid-pity-modes.properties
+**/config/sodium-fingerprint.json
+**/config/chunky/tasks/
+**/config/etf_warnings.json
