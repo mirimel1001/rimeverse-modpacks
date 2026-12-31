@@ -7,7 +7,7 @@
 	#If enabled alongside the mobGriefing gamerule, angels will interact with blocks that emit light
 	block_breaking = true
 	#If enabled, angels can steal items (see the weeping_angels:stealable_items item tag) from players
-	angel_theft = true
+	angel_theft = false
 
 [damage]
 	#Hurt
